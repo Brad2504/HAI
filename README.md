@@ -26,7 +26,14 @@ if you want to use a different file name or path. JSONL files contain one JSON o
 each entry needs a title, an HTTP(S) URL, and keywords:
 
 ```jsonl
-{"title":"Resource title","url":"https://example.org/resource","keywords":["airport","dignified walk-through"]}
+{
+  "title": "Resource title",
+  "url": "https://example.org/resource",
+  "keywords": [
+    "airport",
+    "dignified walk-through"
+  ]
+}
 ```
 
 The loader removes trailing annotations from URLs, skips duplicate, untitled, malformed, and
@@ -46,3 +53,8 @@ File logging requires a writable, persistent server filesystem, so it may not wo
 serverless hosts with ephemeral or read-only filesystems.
 
 Run `npm run build` to create a production build.
+
+## Test Questions
+
+1. Who will take care of me if I am a chaplain while I take care of everyone else?
+2. How to get into spiritual care in boston at a medical center?
