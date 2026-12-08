@@ -1,1946 +1,2519 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chaplaincy and Spiritual Care in the 21st Century — Chaplaincy Innovation Lab</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Chaplaincy and Spiritual Care in the 21st Century — Chaplaincy Innovation
+      Lab
+    </title>
 
-  <!-- Google Fonts: Montserrat & Open Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"
-    rel="stylesheet"
-  />
+    <!-- Google Fonts: Montserrat & Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
 
-  <style>
-    /* ==========================================================================
+    <style>
+      /* ==========================================================================
        Design Tokens & Base Styles
        ========================================================================== */
-    :root {
-      --navy-login: #002d6e;
-      --navy-dropdown: #003373;
-      --navy-dropdown-hover: #002454;
-      --navy-sub-bg: #002659;
-      --navy-text: #1e3a5f;
-      --navy-heading: #1b365d;
-      --pink-accent: #c91a76;
-      --login-hover-purple: #8a1a9c;
-      --body-text: #555e68;
-      --muted-text: #6b7280;
-      --border-light: #e5e7eb;
-      --footer-bg: #e6e7e9;
-      --copyright-bg: #c7c9cc;
-      --cookie-bg: #2e3136;
-      --cookie-ok: #d61f77;
-    }
+      :root {
+        --navy-login: #002d6e;
+        --navy-dropdown: #003373;
+        --navy-dropdown-hover: #002454;
+        --navy-sub-bg: #002659;
+        --navy-text: #1e3a5f;
+        --navy-heading: #1b365d;
+        --pink-accent: #c91a76;
+        --login-hover-purple: #8a1a9c;
+        --body-text: #555e68;
+        --muted-text: #6b7280;
+        --border-light: #e5e7eb;
+        --footer-bg: #e6e7e9;
+        --copyright-bg: #c7c9cc;
+        --cookie-bg: #2e3136;
+        --cookie-ok: #d61f77;
+      }
 
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
 
-    html {
-      scroll-behavior: smooth;
-    }
+      html {
+        scroll-behavior: smooth;
+      }
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background-color: #ffffff;
-      color: var(--body-text);
-      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: #ffffff;
+        color: var(--body-text);
+        font-family:
+          "Open Sans",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
 
-    a {
-      color: inherit;
-    }
+      a {
+        color: inherit;
+      }
 
-    /* ==========================================================================
+      /* ==========================================================================
        1. Sticky Top Navigation Bar
        ========================================================================== */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      width: 100%;
-      background-color: #ffffff;
-      border-bottom: 1px solid var(--border-light);
-      transition: box-shadow 0.2s ease;
-    }
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        width: 100%;
+        background-color: #ffffff;
+        border-bottom: 1px solid var(--border-light);
+        transition: box-shadow 0.2s ease;
+      }
 
-    .site-header.scrolled {
-      box-shadow: 0 2px 10px rgba(0, 20, 50, 0.08);
-    }
+      .site-header.scrolled {
+        box-shadow: 0 2px 10px rgba(0, 20, 50, 0.08);
+      }
 
-    .header-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-      height: 84px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
+      .header-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        height: 84px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
 
-    .brand-link {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-      flex-shrink: 0;
-    }
+      .brand-link {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        flex-shrink: 0;
+      }
 
-    .brand-logo-img {
-      height: 52px;
-      width: auto;
-      display: block;
-      object-fit: contain;
-    }
+      .brand-logo-img {
+        height: 52px;
+        width: auto;
+        display: block;
+        object-fit: contain;
+      }
 
-    /* Desktop Navigation */
-    .desktop-nav {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
+      /* Desktop Navigation */
+      .desktop-nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
 
-    .nav-list {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
+      .nav-list {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
 
-    .nav-item {
-      position: relative;
-      padding: 16px 0;
-    }
+      .nav-item {
+        position: relative;
+        padding: 16px 0;
+      }
 
-    .nav-trigger {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: transparent;
-      border: 0;
-      padding: 0;
-      cursor: pointer;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 13.5px;
-      font-weight: 400;
-      color: var(--navy-text);
-      transition: color 0.18s ease;
-      white-space: nowrap;
-    }
+      .nav-trigger {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+        font-family: "Montserrat", sans-serif;
+        font-size: 13.5px;
+        font-weight: 400;
+        color: var(--navy-text);
+        transition: color 0.18s ease;
+        white-space: nowrap;
+      }
 
-    .nav-trigger:hover {
-      color: var(--pink-accent);
-    }
+      .nav-trigger:hover {
+        color: var(--pink-accent);
+      }
 
-    .nav-label {
-      padding-bottom: 4px;
-      border-bottom: 2px solid transparent;
-    }
+      .nav-label {
+        padding-bottom: 4px;
+        border-bottom: 2px solid transparent;
+      }
 
-    .nav-label.active {
-      border-bottom-color: var(--pink-accent);
-      color: var(--navy-text);
-    }
+      .nav-label.active {
+        border-bottom-color: var(--pink-accent);
+        color: var(--navy-text);
+      }
 
-    .nav-chevron {
-      width: 13px;
-      height: 13px;
-      color: #3b5578;
-      margin-bottom: 2px;
-      transition: transform 0.15s ease;
-    }
+      .nav-chevron {
+        width: 13px;
+        height: 13px;
+        color: #3b5578;
+        margin-bottom: 2px;
+        transition: transform 0.15s ease;
+      }
 
-    .nav-item:hover .nav-chevron,
-    .nav-item.open .nav-chevron {
-      transform: rotate(180deg);
-    }
+      .nav-item:hover .nav-chevron,
+      .nav-item.open .nav-chevron {
+        transform: rotate(180deg);
+      }
 
-    /* Dark Navy Dropdown Menu (#003373) */
-    .dropdown-panel {
-      position: absolute;
-      left: 0;
-      top: 100%;
-      width: 248px;
-      background-color: var(--navy-dropdown);
-      color: #ffffff;
-      box-shadow: 0 12px 28px rgba(0, 20, 50, 0.22);
-      padding: 8px 0;
-      z-index: 60;
-      font-family: 'Montserrat', sans-serif;
-      display: none;
-    }
+      /* Dark Navy Dropdown Menu (#003373) */
+      .dropdown-panel {
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 248px;
+        background-color: var(--navy-dropdown);
+        color: #ffffff;
+        box-shadow: 0 12px 28px rgba(0, 20, 50, 0.22);
+        padding: 8px 0;
+        z-index: 60;
+        font-family: "Montserrat", sans-serif;
+        display: none;
+      }
 
-    .nav-item:hover > .dropdown-panel,
-    .nav-item:focus-within > .dropdown-panel,
-    .nav-item.open > .dropdown-panel {
-      display: block;
-    }
+      .nav-item:hover > .dropdown-panel,
+      .nav-item:focus-within > .dropdown-panel,
+      .nav-item.open > .dropdown-panel {
+        display: block;
+      }
 
-    .dropdown-entry {
-      position: relative;
-    }
+      .dropdown-entry {
+        position: relative;
+      }
 
-    .dropdown-link {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 8px 16px;
-      font-size: 12.5px;
-      line-height: 1.35;
-      color: rgba(255, 255, 255, 0.95);
-      text-decoration: none;
-      transition: background-color 0.15s ease;
-    }
+      .dropdown-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 16px;
+        font-size: 12.5px;
+        line-height: 1.35;
+        color: rgba(255, 255, 255, 0.95);
+        text-decoration: none;
+        transition: background-color 0.15s ease;
+      }
 
-    .dropdown-link:hover,
-    .dropdown-link.active {
-      background-color: var(--navy-dropdown-hover);
-      color: #ffffff;
-    }
+      .dropdown-link:hover,
+      .dropdown-link.active {
+        background-color: var(--navy-dropdown-hover);
+        color: #ffffff;
+      }
 
-    .dropdown-link.active {
-      font-weight: 500;
-    }
+      .dropdown-link.active {
+        font-weight: 500;
+      }
 
-    .sub-arrow {
-      width: 12px;
-      height: 12px;
-      opacity: 0.8;
-      flex-shrink: 0;
-      margin-left: 8px;
-    }
+      .sub-arrow {
+        width: 12px;
+        height: 12px;
+        opacity: 0.8;
+        flex-shrink: 0;
+        margin-left: 8px;
+      }
 
-    /* Flyout Submenu */
-    .submenu-panel {
-      position: absolute;
-      left: 100%;
-      top: 0;
-      width: 205px;
-      background-color: var(--navy-sub-bg);
-      color: #ffffff;
-      box-shadow: 0 12px 24px rgba(0, 20, 50, 0.24);
-      padding: 6px 0;
-      border-left: 1px solid rgba(255, 255, 255, 0.15);
-      display: none;
-    }
+      /* Flyout Submenu */
+      .submenu-panel {
+        position: absolute;
+        left: 100%;
+        top: 0;
+        width: 205px;
+        background-color: var(--navy-sub-bg);
+        color: #ffffff;
+        box-shadow: 0 12px 24px rgba(0, 20, 50, 0.24);
+        padding: 6px 0;
+        border-left: 1px solid rgba(255, 255, 255, 0.15);
+        display: none;
+      }
 
-    .dropdown-entry:hover > .submenu-panel,
-    .dropdown-entry:focus-within > .submenu-panel {
-      display: block;
-    }
+      .dropdown-entry:hover > .submenu-panel,
+      .dropdown-entry:focus-within > .submenu-panel {
+        display: block;
+      }
 
-    .submenu-link {
-      display: block;
-      padding: 7px 16px;
-      font-size: 12px;
-      color: rgba(255, 255, 255, 0.9);
-      text-decoration: none;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
+      .submenu-link {
+        display: block;
+        padding: 7px 16px;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.9);
+        text-decoration: none;
+        transition:
+          background-color 0.15s ease,
+          color 0.15s ease;
+      }
 
-    .submenu-link:hover {
-      background-color: #003880;
-      color: #ffffff;
-    }
+      .submenu-link:hover {
+        background-color: #003880;
+        color: #ffffff;
+      }
 
-    /* STRICT REQUIREMENT: Log In Button (#002d6e -> hover #8a1a9c) */
-    .cil-login-btn {
-      background-color: var(--navy-login);
-      color: #ffffff;
-      font-family: 'Montserrat', 'Open Sans', sans-serif;
-      font-size: 13.5px;
-      font-weight: 500;
-      padding: 9px 16px;
-      border-radius: 3px;
-      border: none;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      line-height: 1.2;
-      white-space: nowrap;
-      transition: background-color 0.22s ease;
-    }
+      /* STRICT REQUIREMENT: Log In Button (#002d6e -> hover #8a1a9c) */
+      .cil-login-btn {
+        background-color: var(--navy-login);
+        color: #ffffff;
+        font-family: "Montserrat", "Open Sans", sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        padding: 9px 16px;
+        border-radius: 3px;
+        border: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1.2;
+        white-space: nowrap;
+        transition: background-color 0.22s ease;
+      }
 
-    .cil-login-btn:hover {
-      background-color: var(--login-hover-purple);
-    }
+      .cil-login-btn:hover {
+        background-color: var(--login-hover-purple);
+      }
 
-    /* STRICT REQUIREMENT: Pink "Order here" Button (#c91a76 -> hover #002d6e) */
-    .cil-order-btn {
-      background-color: var(--pink-accent);
-      color: #ffffff;
-      font-family: 'Montserrat', 'Open Sans', sans-serif;
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 10px 26px;
-      border-radius: 4px;
-      border: none;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: background-color 0.22s ease, box-shadow 0.2s ease;
-    }
+      /* STRICT REQUIREMENT: Pink "Order here" Button (#c91a76 -> hover #002d6e) */
+      .cil-order-btn {
+        background-color: var(--pink-accent);
+        color: #ffffff;
+        font-family: "Montserrat", "Open Sans", sans-serif;
+        font-size: 13.5px;
+        font-weight: 600;
+        padding: 10px 26px;
+        border-radius: 4px;
+        border: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background-color 0.22s ease,
+          box-shadow 0.2s ease;
+      }
 
-    .cil-order-btn:hover {
-      background-color: var(--navy-login);
-      box-shadow: 0 4px 12px rgba(0, 45, 110, 0.24);
-    }
+      .cil-order-btn:hover {
+        background-color: var(--navy-login);
+        box-shadow: 0 4px 12px rgba(0, 45, 110, 0.24);
+      }
 
-    .icon-btn {
-      background: transparent;
-      border: 0;
-      padding: 8px;
-      border-radius: 4px;
-      color: var(--navy-text);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: color 0.18s ease, background-color 0.18s ease;
-    }
+      .icon-btn {
+        background: transparent;
+        border: 0;
+        padding: 8px;
+        border-radius: 4px;
+        color: var(--navy-text);
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          color 0.18s ease,
+          background-color 0.18s ease;
+      }
 
-    .icon-btn:hover {
-      color: var(--pink-accent);
-      background-color: #f1f5f9;
-    }
+      .icon-btn:hover {
+        color: var(--pink-accent);
+        background-color: #f1f5f9;
+      }
 
-    /* Search Overlay Bar */
-    .search-bar {
-      display: none;
-      background-color: #f7f9fc;
-      border-top: 1px solid #e2e8f0;
-      padding: 12px 20px;
-    }
+      /* Search Overlay Bar */
+      .search-bar {
+        display: none;
+        background-color: #f7f9fc;
+        border-top: 1px solid #e2e8f0;
+        padding: 12px 20px;
+      }
 
-    .search-bar.open {
-      display: block;
-    }
+      .search-bar.open {
+        display: block;
+      }
 
-    .search-form {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+      .search-form {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
 
-    .search-input {
-      width: 100%;
-      background-color: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 4px;
-      padding: 8px 12px;
-      font-size: 14px;
-      color: #334155;
-      outline: none;
-    }
+      .search-input {
+        width: 100%;
+        background-color: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-radius: 4px;
+        padding: 8px 12px;
+        font-size: 14px;
+        color: #334155;
+        outline: none;
+      }
 
-    .search-input:focus {
-      border-color: var(--navy-login);
-    }
+      .search-input:focus {
+        border-color: var(--navy-login);
+      }
 
-    .search-notice {
-      max-width: 1200px;
-      margin: 8px auto 0;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--navy-login);
-    }
+      .search-notice {
+        max-width: 1200px;
+        margin: 8px auto 0;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--navy-login);
+      }
 
-    /* Mobile Header Controls & Drawer */
-    .mobile-controls {
-      display: none;
-      align-items: center;
-      gap: 8px;
-    }
+      /* Mobile Header Controls & Drawer */
+      .mobile-controls {
+        display: none;
+        align-items: center;
+        gap: 8px;
+      }
 
-    .mobile-drawer {
-      display: none;
-      background-color: var(--navy-dropdown);
-      color: #ffffff;
-      padding: 16px 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
+      .mobile-drawer {
+        display: none;
+        background-color: var(--navy-dropdown);
+        color: #ffffff;
+        padding: 16px 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+      }
 
-    .mobile-drawer.open {
-      display: block;
-    }
+      .mobile-drawer.open {
+        display: block;
+      }
 
-    .mobile-drawer a {
-      display: block;
-      padding: 9px 10px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.92);
-      text-decoration: none;
-      border-radius: 3px;
-    }
+      .mobile-drawer a {
+        display: block;
+        padding: 9px 10px;
+        font-family: "Montserrat", sans-serif;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.92);
+        text-decoration: none;
+        border-radius: 3px;
+      }
 
-    .mobile-drawer a.active {
-      background-color: var(--navy-dropdown-hover);
-      font-weight: 600;
-      border-left: 3px solid var(--pink-accent);
-    }
+      .mobile-drawer a.active {
+        background-color: var(--navy-dropdown-hover);
+        font-weight: 600;
+        border-left: 3px solid var(--pink-accent);
+      }
 
-    /* ==========================================================================
+      /* ==========================================================================
        2. Hero Banner (Soft Blue-Teal Bokeh)
        ========================================================================== */
-    .hero-banner {
-      position: relative;
-      width: 100%;
-      min-height: 140px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 32px 20px;
-      overflow: hidden;
-      background:
-        radial-gradient(circle 72px at 10% 62%, rgba(255, 255, 255, 0.58) 0%, rgba(255, 255, 255, 0.14) 65%, transparent 100%),
-        radial-gradient(circle 52px at 17% 32%, rgba(212, 238, 242, 0.65) 0%, transparent 100%),
-        radial-gradient(circle 66px at 36% 28%, rgba(255, 255, 255, 0.45) 0%, transparent 100%),
-        radial-gradient(circle 58px at 50% 74%, rgba(190, 224, 232, 0.52) 0%, transparent 100%),
-        radial-gradient(circle 68px at 66% 38%, rgba(255, 255, 255, 0.50) 0%, transparent 100%),
-        radial-gradient(circle 72px at 84% 50%, rgba(255, 255, 255, 0.48) 0%, transparent 100%),
-        radial-gradient(circle 48px at 94% 26%, rgba(255, 255, 255, 0.44) 0%, transparent 100%),
-        linear-gradient(105deg, #c2d9e0 0%, #d8e9ed 28%, #e2f0f2 52%, #cfe3e8 78%, #bccfd6 100%);
-    }
+      .hero-banner {
+        position: relative;
+        width: 100%;
+        min-height: 140px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 20px;
+        overflow: hidden;
+        background:
+          radial-gradient(
+            circle 72px at 10% 62%,
+            rgba(255, 255, 255, 0.58) 0%,
+            rgba(255, 255, 255, 0.14) 65%,
+            transparent 100%
+          ),
+          radial-gradient(
+            circle 52px at 17% 32%,
+            rgba(212, 238, 242, 0.65) 0%,
+            transparent 100%
+          ),
+          radial-gradient(
+            circle 66px at 36% 28%,
+            rgba(255, 255, 255, 0.45) 0%,
+            transparent 100%
+          ),
+          radial-gradient(
+            circle 58px at 50% 74%,
+            rgba(190, 224, 232, 0.52) 0%,
+            transparent 100%
+          ),
+          radial-gradient(
+            circle 68px at 66% 38%,
+            rgba(255, 255, 255, 0.5) 0%,
+            transparent 100%
+          ),
+          radial-gradient(
+            circle 72px at 84% 50%,
+            rgba(255, 255, 255, 0.48) 0%,
+            transparent 100%
+          ),
+          radial-gradient(
+            circle 48px at 94% 26%,
+            rgba(255, 255, 255, 0.44) 0%,
+            transparent 100%
+          ),
+          linear-gradient(
+            105deg,
+            #c2d9e0 0%,
+            #d8e9ed 28%,
+            #e2f0f2 52%,
+            #cfe3e8 78%,
+            #bccfd6 100%
+          );
+      }
 
-    .hero-title {
-      margin: 0;
-      text-align: center;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 29px;
-      letter-spacing: -0.01em;
-      line-height: 1.3;
-      color: var(--navy-heading);
-      text-shadow: 0 1px 12px rgba(255, 255, 255, 0.55);
-    }
+      .hero-title {
+        margin: 0;
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        font-size: 29px;
+        letter-spacing: -0.01em;
+        line-height: 1.3;
+        color: var(--navy-heading);
+        text-shadow: 0 1px 12px rgba(255, 255, 255, 0.55);
+      }
 
-    /* ==========================================================================
+      /* ==========================================================================
        3. Two-Column Main Layout (~65% Left / ~35% Right)
        ========================================================================== */
-    .main-container {
-      flex: 1;
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
+      .main-container {
+        flex: 1;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
 
-    .content-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
-      gap: 48px;
-      align-items: start;
-    }
+      .content-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+        gap: 48px;
+        align-items: start;
+      }
 
-    .order-btn-row {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 24px;
-    }
+      .order-btn-row {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 24px;
+      }
 
-    .body-copy {
-      font-size: 14px;
-      line-height: 1.78;
-      color: var(--body-text);
-      margin: 0 0 20px 0;
-    }
+      .body-copy {
+        font-size: 14px;
+        line-height: 1.78;
+        color: var(--body-text);
+        margin: 0 0 20px 0;
+      }
 
-    .pink-link {
-      font-weight: 600;
-      color: var(--pink-accent);
-      text-decoration: none;
-      transition: color 0.18s ease;
-    }
+      .pink-link {
+        font-weight: 600;
+        color: var(--pink-accent);
+        text-decoration: none;
+        transition: color 0.18s ease;
+      }
 
-    .pink-link:hover {
-      color: var(--navy-login);
-      text-decoration: underline;
-    }
+      .pink-link:hover {
+        color: var(--navy-login);
+        text-decoration: underline;
+      }
 
-    .chapter-list {
-      list-style-type: disc;
-      padding-left: 22px;
-      margin: 0;
-    }
+      .chapter-list {
+        list-style-type: disc;
+        padding-left: 22px;
+        margin: 0;
+      }
 
-    .chapter-list li {
-      font-size: 13.5px;
-      line-height: 1.68;
-      color: #3d4652;
-      margin-bottom: 8px;
-      padding-left: 4px;
-    }
+      .chapter-list li {
+        font-size: 13.5px;
+        line-height: 1.68;
+        color: #3d4652;
+        margin-bottom: 8px;
+        padding-left: 4px;
+      }
 
-    /* Webinar Promo Banner */
-    .webinar-wrap {
-      margin-top: 36px;
-    }
+      /* Webinar Promo Banner */
+      .webinar-wrap {
+        margin-top: 36px;
+      }
 
-    .webinar-trigger {
-      display: block;
-      width: 100%;
-      padding: 0;
-      border: 0;
-      background: transparent;
-      cursor: pointer;
-      text-align: left;
-      transition: opacity 0.2s ease;
-    }
+      .webinar-trigger {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+        text-align: left;
+        transition: opacity 0.2s ease;
+      }
 
-    .webinar-trigger:hover {
-      opacity: 0.96;
-    }
+      .webinar-trigger:hover {
+        opacity: 0.96;
+      }
 
-    .webinar-card {
-      width: 100%;
-      overflow: hidden;
-      border-radius: 2px;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 2px 8px rgba(15, 35, 58, 0.08);
-      background-color: #ffffff;
-    }
+      .webinar-card {
+        width: 100%;
+        overflow: hidden;
+        border-radius: 2px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 2px 8px rgba(15, 35, 58, 0.08);
+        background-color: #ffffff;
+      }
 
-    .webinar-top {
-      padding: 16px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      background: linear-gradient(105deg, #2b5082 0%, #3a649a 52%, #5277a6 100%);
-    }
+      .webinar-top {
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        background: linear-gradient(
+          105deg,
+          #2b5082 0%,
+          #3a649a 52%,
+          #5277a6 100%
+        );
+      }
 
-    .webinar-kicker {
-      color: rgba(255, 255, 255, 0.88);
-      font-family: 'Montserrat', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 3px;
-    }
+      .webinar-kicker {
+        color: rgba(255, 255, 255, 0.88);
+        font-family: "Montserrat", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        margin-bottom: 3px;
+      }
 
-    .webinar-heading {
-      color: #ffffff;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 24px;
-      font-weight: 800;
-      line-height: 1.15;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
-    }
+      .webinar-heading {
+        color: #ffffff;
+        font-family: "Montserrat", sans-serif;
+        font-size: 24px;
+        font-weight: 800;
+        line-height: 1.15;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      }
 
-    .webinar-bottom {
-      display: flex;
-      align-items: stretch;
-    }
+      .webinar-bottom {
+        display: flex;
+        align-items: stretch;
+      }
 
-    .webinar-magenta {
-      position: relative;
-      flex: 1.5;
-      background-color: var(--pink-accent);
-      padding: 12px 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
+      .webinar-magenta {
+        position: relative;
+        flex: 1.5;
+        background-color: var(--pink-accent);
+        padding: 12px 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
 
-    .webinar-date {
-      color: #f9e24c;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 18px;
-      line-height: 1.2;
-    }
+      .webinar-date {
+        color: #f9e24c;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        font-size: 18px;
+        line-height: 1.2;
+      }
 
-    .webinar-url {
-      color: #ffffff;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 15px;
-      margin-top: 2px;
-    }
+      .webinar-url {
+        color: #ffffff;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        font-size: 15px;
+        margin-top: 2px;
+      }
 
-    .webinar-chevron {
-      position: absolute;
-      top: 0;
-      right: -20px;
-      bottom: 0;
-      width: 28px;
-      background-color: #f9e24c;
-      clip-path: polygon(0 0, 48% 0, 100% 50%, 48% 100%, 0 100%, 52% 50%);
-    }
+      .webinar-chevron {
+        position: absolute;
+        top: 0;
+        right: -20px;
+        bottom: 0;
+        width: 28px;
+        background-color: #f9e24c;
+        clip-path: polygon(0 0, 48% 0, 100% 50%, 48% 100%, 0 100%, 52% 50%);
+      }
 
-    .webinar-logo-panel {
-      flex: 1;
-      background-color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 24px;
-    }
+      .webinar-logo-panel {
+        flex: 1;
+        background-color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 24px;
+      }
 
-    .webinar-logo-img {
-      height: 38px;
-      width: auto;
-      object-fit: contain;
-      display: block;
-    }
+      .webinar-logo-img {
+        height: 38px;
+        width: auto;
+        object-fit: contain;
+        display: block;
+      }
 
-    .section-divider {
-      border: 0;
-      border-top: 1px solid var(--border-light);
-      margin: 28px 0;
-    }
+      .section-divider {
+        border: 0;
+        border-top: 1px solid var(--border-light);
+        margin: 28px 0;
+      }
 
-    /* Boston University Video Card */
-    .video-trigger {
-      display: block;
-      width: 100%;
-      padding: 0;
-      border: 1px solid #e2e8f0;
-      border-radius: 2px;
-      overflow: hidden;
-      background-color: #000000;
-      box-shadow: 0 4px 14px rgba(15, 35, 58, 0.12);
-      cursor: pointer;
-      transition: box-shadow 0.2s ease;
-    }
+      /* Boston University Video Card */
+      .video-trigger {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 1px solid #e2e8f0;
+        border-radius: 2px;
+        overflow: hidden;
+        background-color: #000000;
+        box-shadow: 0 4px 14px rgba(15, 35, 58, 0.12);
+        cursor: pointer;
+        transition: box-shadow 0.2s ease;
+      }
 
-    .video-trigger:hover {
-      box-shadow: 0 8px 22px rgba(15, 35, 58, 0.2);
-    }
+      .video-trigger:hover {
+        box-shadow: 0 8px 22px rgba(15, 35, 58, 0.2);
+      }
 
-    .video-img {
-      width: 100%;
-      height: auto;
-      display: block;
-      transition: transform 0.3s ease;
-    }
+      .video-img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.3s ease;
+      }
 
-    .video-trigger:hover .video-img {
-      transform: scale(1.01);
-    }
+      .video-trigger:hover .video-img {
+        transform: scale(1.01);
+      }
 
-    /* ==========================================================================
+      /* ==========================================================================
        Right Sidebar Column (~35%)
        ========================================================================== */
-    .sidebar {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .testimonial {
-      text-align: center;
-      font-style: italic;
-      font-size: 14px;
-      line-height: 1.6;
-      color: var(--muted-text);
-      margin-bottom: 20px;
-    }
-
-    .testimonial-author {
-      margin-top: 8px;
-      font-size: 13.5px;
-    }
-
-    .book-trigger {
-      display: block;
-      width: 270px;
-      max-width: 100%;
-      padding: 0;
-      border: 1px solid #e2e8f0;
-      border-radius: 2px;
-      overflow: hidden;
-      background-color: #ffffff;
-      box-shadow: 0 6px 18px rgba(15, 35, 58, 0.16);
-      cursor: pointer;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .book-trigger:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 26px rgba(15, 35, 58, 0.24);
-    }
-
-    .book-img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .book-caption {
-      text-align: center;
-      font-style: italic;
-      font-size: 13px;
-      line-height: 1.6;
-      color: var(--muted-text);
-      margin: 16px 0 28px;
-      max-width: 290px;
-    }
-
-    .sidebar-divider {
-      width: 100%;
-      height: 1px;
-      background-color: var(--border-light);
-      margin-bottom: 24px;
-    }
-
-    /* Sidebar Two-Column Sub-Grid */
-    .sidebar-subgrid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      width: 100%;
-      align-items: start;
-    }
-
-    .resource-card {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .resource-link {
-      text-decoration: none;
-      display: block;
-    }
-
-    .resource-title {
-      margin: 0 0 14px 0;
-      min-height: 62px;
-      display: flex;
-      align-items: flex-start;
-      justify-content: center;
-      text-align: center;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 600;
-      font-size: 15px;
-      line-height: 1.35;
-      color: var(--navy-login);
-      transition: color 0.18s ease;
-    }
-
-    .resource-link:hover .resource-title {
-      color: var(--pink-accent);
-    }
-
-    /* Square crop frame for left & right halves of sidebar.PNG */
-    .sidebar-crop-box {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      position: relative;
-      overflow: hidden;
-      border-radius: 2px;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 2px 6px rgba(15, 35, 58, 0.08);
-      margin-bottom: 14px;
-      background-color: #f1f5f9;
-      transition: transform 0.2s ease;
-    }
-
-    .resource-link:hover .sidebar-crop-box {
-      transform: translateY(-2px);
-    }
-
-    .sidebar-crop-img {
-      position: absolute;
-      top: 0;
-      height: 100%;
-      width: auto;
-      max-width: none;
-      display: block;
-    }
-
-    .sidebar-crop-left {
-      left: 0;
-    }
-
-    .sidebar-crop-right {
-      right: 0;
-    }
-
-    .resource-desc {
-      margin: 0;
-      font-size: 13px;
-      line-height: 1.7;
-      color: var(--body-text);
-    }
-
-    /* ==========================================================================
-       4. Footer & Copyright Bar
-       ========================================================================== */
-    .site-footer {
-      width: 100%;
-    }
-
-    .footer-upper {
-      background-color: var(--footer-bg);
-      padding: 48px 24px;
-      border-top: 1px solid #d9dce0;
-    }
-
-    .footer-grid {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 32px;
-      text-align: center;
-    }
-
-    .footer-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .footer-logo-img {
-      height: 44px;
-      width: auto;
-      display: block;
-      object-fit: contain;
-      mix-blend-mode: multiply;
-      margin-bottom: 16px;
-    }
-
-    .footer-contact-link {
-      font-size: 12.5px;
-      color: var(--pink-accent);
-      text-decoration: none;
-      margin-bottom: 6px;
-    }
-
-    .footer-contact-link:hover {
-      text-decoration: underline;
-    }
-
-    .footer-heading {
-      margin: 0 0 14px 0;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--navy-text);
-    }
-
-    .footer-links {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 12.5px;
-      color: var(--body-text);
-    }
-
-    .footer-links a {
-      text-decoration: none;
-      transition: color 0.18s ease;
-    }
-
-    .footer-links a:hover {
-      color: var(--pink-accent);
-    }
-
-    .footer-copyright {
-      position: relative;
-      background-color: var(--copyright-bg);
-      padding: 20px 24px 62px;
-      text-align: center;
-      font-size: 11.5px;
-      color: #4b525a;
-      transition: padding-bottom 0.2s ease;
-    }
-
-    .footer-copyright.cookie-closed {
-      padding-bottom: 20px;
-    }
-
-    /* Back-to-Top Floating Button */
-    .back-to-top {
-      position: fixed;
-      right: 20px;
-      bottom: 54px;
-      z-index: 40;
-      width: 36px;
-      height: 36px;
-      border-radius: 999px;
-      border: 0;
-      background-color: #60768f;
-      color: #ffffff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
-      transition: background-color 0.2s ease, bottom 0.2s ease;
-    }
-
-    .back-to-top:hover {
-      background-color: var(--navy-login);
-    }
-
-    .back-to-top.cookie-closed {
-      bottom: 16px;
-    }
-
-    /* ==========================================================================
-       5. Fixed Cookie Consent Bar
-       ========================================================================== */
-    .cookie-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 50;
-      background-color: var(--cookie-bg);
-      color: #ffffff;
-      padding: 10px 44px 10px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.22);
-    }
-
-    .cookie-bar.hidden {
-      display: none;
-    }
-
-    .cookie-text {
-      margin: 0;
-      font-size: 11.5px;
-      color: #e6eaee;
-      text-align: center;
-    }
-
-    .cookie-ok-btn {
-      background-color: var(--cookie-ok);
-      color: #ffffff;
-      border: 0;
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-size: 11px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background-color 0.18s ease;
-    }
-
-    .cookie-ok-btn:hover {
-      background-color: #b81664;
-    }
-
-    .cookie-close-btn {
-      position: absolute;
-      right: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      background: transparent;
-      border: 0;
-      color: #94a3b8;
-      cursor: pointer;
-      padding: 4px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .cookie-close-btn:hover {
-      color: #ffffff;
-    }
-
-    /* ==========================================================================
-       6. Modals (Order, Log In, Video Preview)
-       ========================================================================== */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 70;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      background-color: rgba(15, 23, 42, 0.6);
-      backdrop-filter: blur(2px);
-      padding: 16px;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-box {
-      position: relative;
-      width: 100%;
-      max-width: 440px;
-      background-color: #ffffff;
-      border-radius: 6px;
-      padding: 24px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
-      border-top: 4px solid var(--pink-accent);
-    }
-
-    .modal-box.navy-top {
-      max-width: 390px;
-      border-top-color: var(--navy-login);
-    }
-
-    .modal-box.video-box {
-      max-width: 640px;
-      padding: 0;
-      background-color: #020617;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      overflow: hidden;
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: transparent;
-      border: 0;
-      color: #94a3b8;
-      cursor: pointer;
-      padding: 4px;
-    }
-
-    .modal-close:hover {
-      color: #334155;
-    }
-
-    .modal-title {
-      margin: 0 0 8px 0;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 18px;
-      font-weight: 700;
-      color: #1f3b64;
-    }
-
-    .modal-text {
-      margin: 0 0 16px 0;
-      font-size: 14px;
-      line-height: 1.6;
-      color: #475569;
-    }
-
-    .discount-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background-color: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 4px;
-      padding: 10px 12px;
-      margin-bottom: 16px;
-    }
-
-    .discount-code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--navy-login);
-      letter-spacing: 0.08em;
-    }
-
-    .copy-btn {
-      background: transparent;
-      border: 0;
-      color: var(--pink-accent);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .copy-btn:hover {
-      color: var(--navy-login);
-    }
-
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      margin-top: 16px;
-    }
-
-    .btn-ghost {
-      background: transparent;
-      border: 0;
-      padding: 8px 14px;
-      border-radius: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      color: #475569;
-      cursor: pointer;
-    }
-
-    .btn-ghost:hover {
-      background-color: #f1f5f9;
-    }
-
-    .form-group {
-      margin-bottom: 12px;
-    }
-
-    .form-label {
-      display: block;
-      font-size: 12px;
-      font-weight: 600;
-      color: #475569;
-      margin-bottom: 4px;
-    }
-
-    .form-input {
-      width: 100%;
-      border: 1px solid #cbd5e1;
-      border-radius: 4px;
-      padding: 8px 12px;
-      font-size: 14px;
-      outline: none;
-    }
-
-    .form-input:focus {
-      border-color: var(--navy-login);
-    }
-
-    .form-status {
-      display: none;
-      margin-top: 8px;
-      padding: 8px 12px;
-      border-radius: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      color: #047857;
-      background-color: #ecfdf5;
-      border: 1px solid #a7f3d0;
-    }
-
-    .form-status.visible {
-      display: block;
-    }
-
-    .video-modal-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 16px;
-      background-color: #0f172a;
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 600;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .video-modal-body {
-      padding: 28px 24px;
-      text-align: center;
-      color: #cbd5e1;
-    }
-
-    .play-circle {
-      width: 64px;
-      height: 64px;
-      margin: 0 auto 14px;
-      border-radius: 999px;
-      background-color: rgba(201, 26, 118, 0.2);
-      border: 1px solid var(--pink-accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--pink-accent);
-    }
-
-    /* ==========================================================================
-       Responsive Breakpoints
-       ========================================================================== */
-    @media (max-width: 1024px) {
-      .desktop-nav {
-        display: none;
-      }
-      .mobile-controls {
+      .sidebar {
         display: flex;
+        flex-direction: column;
+        align-items: center;
       }
-      .content-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-      }
-    }
 
-    @media (max-width: 768px) {
-      .hero-title {
-        font-size: 22px;
+      .testimonial {
+        text-align: center;
+        font-style: italic;
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--muted-text);
+        margin-bottom: 20px;
       }
-      .webinar-bottom {
+
+      .testimonial-author {
+        margin-top: 8px;
+        font-size: 13.5px;
+      }
+
+      .book-trigger {
+        display: block;
+        width: 270px;
+        max-width: 100%;
+        padding: 0;
+        border: 1px solid #e2e8f0;
+        border-radius: 2px;
+        overflow: hidden;
+        background-color: #ffffff;
+        box-shadow: 0 6px 18px rgba(15, 35, 58, 0.16);
+        cursor: pointer;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .book-trigger:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(15, 35, 58, 0.24);
+      }
+
+      .book-img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .book-caption {
+        text-align: center;
+        font-style: italic;
+        font-size: 13px;
+        line-height: 1.6;
+        color: var(--muted-text);
+        margin: 16px 0 28px;
+        max-width: 290px;
+      }
+
+      .sidebar-divider {
+        width: 100%;
+        height: 1px;
+        background-color: var(--border-light);
+        margin-bottom: 24px;
+      }
+
+      /* Sidebar Two-Column Sub-Grid */
+      .sidebar-subgrid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        width: 100%;
+        align-items: start;
+      }
+
+      .resource-card {
+        display: flex;
         flex-direction: column;
       }
-      .webinar-chevron {
+
+      .resource-link {
+        text-decoration: none;
+        display: block;
+      }
+
+      .resource-title {
+        margin: 0 0 14px 0;
+        min-height: 62px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 1.35;
+        color: var(--navy-login);
+        transition: color 0.18s ease;
+      }
+
+      .resource-link:hover .resource-title {
+        color: var(--pink-accent);
+      }
+
+      /* Square crop frame for left & right halves of sidebar.PNG */
+      .sidebar-crop-box {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        position: relative;
+        overflow: hidden;
+        border-radius: 2px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 2px 6px rgba(15, 35, 58, 0.08);
+        margin-bottom: 14px;
+        background-color: #f1f5f9;
+        transition: transform 0.2s ease;
+      }
+
+      .resource-link:hover .sidebar-crop-box {
+        transform: translateY(-2px);
+      }
+
+      .sidebar-crop-img {
+        position: absolute;
+        top: 0;
+        height: 100%;
+        width: auto;
+        max-width: none;
+        display: block;
+      }
+
+      .sidebar-crop-left {
+        left: 0;
+      }
+
+      .sidebar-crop-right {
+        right: 0;
+      }
+
+      .resource-desc {
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.7;
+        color: var(--body-text);
+      }
+
+      /* ==========================================================================
+       4. Footer & Copyright Bar
+       ========================================================================== */
+      .site-footer {
+        width: 100%;
+      }
+
+      .footer-upper {
+        background-color: var(--footer-bg);
+        padding: 48px 24px;
+        border-top: 1px solid #d9dce0;
+      }
+
+      .footer-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 32px;
+        text-align: center;
+      }
+
+      .footer-col {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .footer-logo-img {
+        height: 44px;
+        width: auto;
+        display: block;
+        object-fit: contain;
+        mix-blend-mode: multiply;
+        margin-bottom: 16px;
+      }
+
+      .footer-contact-link {
+        font-size: 12.5px;
+        color: var(--pink-accent);
+        text-decoration: none;
+        margin-bottom: 6px;
+      }
+
+      .footer-contact-link:hover {
+        text-decoration: underline;
+      }
+
+      .footer-heading {
+        margin: 0 0 14px 0;
+        font-family: "Montserrat", sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--navy-text);
+      }
+
+      .footer-links {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 12.5px;
+        color: var(--body-text);
+      }
+
+      .footer-links a {
+        text-decoration: none;
+        transition: color 0.18s ease;
+      }
+
+      .footer-links a:hover {
+        color: var(--pink-accent);
+      }
+
+      .footer-copyright {
+        position: relative;
+        background-color: var(--copyright-bg);
+        padding: 20px 24px 62px;
+        text-align: center;
+        font-size: 11.5px;
+        color: #4b525a;
+        transition: padding-bottom 0.2s ease;
+      }
+
+      .footer-copyright.cookie-closed {
+        padding-bottom: 20px;
+      }
+
+      /* Back-to-Top Floating Button */
+      .back-to-top {
+        position: fixed;
+        right: 20px;
+        bottom: 54px;
+        z-index: 40;
+        width: 36px;
+        height: 36px;
+        border-radius: 999px;
+        border: 0;
+        background-color: #60768f;
+        color: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        transition:
+          background-color 0.2s ease,
+          bottom 0.2s ease;
+      }
+
+      .back-to-top:hover {
+        background-color: var(--navy-login);
+      }
+
+      .back-to-top.cookie-closed {
+        bottom: 16px;
+      }
+
+      /* ==========================================================================
+       5. Fixed Cookie Consent Bar
+       ========================================================================== */
+      .cookie-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        background-color: var(--cookie-bg);
+        color: #ffffff;
+        padding: 10px 44px 10px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.22);
+      }
+
+      .cookie-bar.hidden {
         display: none;
       }
-      .footer-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
 
-    @media (max-width: 480px) {
-      .footer-grid {
-        grid-template-columns: 1fr;
+      .cookie-text {
+        margin: 0;
+        font-size: 11.5px;
+        color: #e6eaee;
+        text-align: center;
       }
-    }
-  </style>
-</head>
-<body id="top">
-  <!-- ========================================================================
+
+      .cookie-ok-btn {
+        background-color: var(--cookie-ok);
+        color: #ffffff;
+        border: 0;
+        border-radius: 999px;
+        padding: 4px 12px;
+        font-size: 11px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background-color 0.18s ease;
+      }
+
+      .cookie-ok-btn:hover {
+        background-color: #b81664;
+      }
+
+      .cookie-close-btn {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: transparent;
+        border: 0;
+        color: #94a3b8;
+        cursor: pointer;
+        padding: 4px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .cookie-close-btn:hover {
+        color: #ffffff;
+      }
+
+      /* ==========================================================================
+       6. Modals (Order, Log In, Video Preview)
+       ========================================================================== */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 70;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(15, 23, 42, 0.6);
+        backdrop-filter: blur(2px);
+        padding: 16px;
+      }
+
+      .modal-backdrop.open {
+        display: flex;
+      }
+
+      .modal-box {
+        position: relative;
+        width: 100%;
+        max-width: 440px;
+        background-color: #ffffff;
+        border-radius: 6px;
+        padding: 24px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        border-top: 4px solid var(--pink-accent);
+      }
+
+      .modal-box.navy-top {
+        max-width: 390px;
+        border-top-color: var(--navy-login);
+      }
+
+      .modal-box.video-box {
+        max-width: 640px;
+        padding: 0;
+        background-color: #020617;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        overflow: hidden;
+      }
+
+      .modal-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: transparent;
+        border: 0;
+        color: #94a3b8;
+        cursor: pointer;
+        padding: 4px;
+      }
+
+      .modal-close:hover {
+        color: #334155;
+      }
+
+      .modal-title {
+        margin: 0 0 8px 0;
+        font-family: "Montserrat", sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        color: #1f3b64;
+      }
+
+      .modal-text {
+        margin: 0 0 16px 0;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #475569;
+      }
+
+      .discount-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 4px;
+        padding: 10px 12px;
+        margin-bottom: 16px;
+      }
+
+      .discount-code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy-login);
+        letter-spacing: 0.08em;
+      }
+
+      .copy-btn {
+        background: transparent;
+        border: 0;
+        color: var(--pink-accent);
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .copy-btn:hover {
+        color: var(--navy-login);
+      }
+
+      .modal-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 8px;
+        margin-top: 16px;
+      }
+
+      .btn-ghost {
+        background: transparent;
+        border: 0;
+        padding: 8px 14px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #475569;
+        cursor: pointer;
+      }
+
+      .btn-ghost:hover {
+        background-color: #f1f5f9;
+      }
+
+      .form-group {
+        margin-bottom: 12px;
+      }
+
+      .form-label {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        color: #475569;
+        margin-bottom: 4px;
+      }
+
+      .form-input {
+        width: 100%;
+        border: 1px solid #cbd5e1;
+        border-radius: 4px;
+        padding: 8px 12px;
+        font-size: 14px;
+        outline: none;
+      }
+
+      .form-input:focus {
+        border-color: var(--navy-login);
+      }
+
+      .form-status {
+        display: none;
+        margin-top: 8px;
+        padding: 8px 12px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #047857;
+        background-color: #ecfdf5;
+        border: 1px solid #a7f3d0;
+      }
+
+      .form-status.visible {
+        display: block;
+      }
+
+      .video-modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 16px;
+        background-color: #0f172a;
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 600;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .video-modal-body {
+        padding: 28px 24px;
+        text-align: center;
+        color: #cbd5e1;
+      }
+
+      .play-circle {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 14px;
+        border-radius: 999px;
+        background-color: rgba(201, 26, 118, 0.2);
+        border: 1px solid var(--pink-accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--pink-accent);
+      }
+
+      /* ==========================================================================
+       Responsive Breakpoints
+       ========================================================================== */
+      @media (max-width: 1024px) {
+        .desktop-nav {
+          display: none;
+        }
+        .mobile-controls {
+          display: flex;
+        }
+        .content-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 22px;
+        }
+        .webinar-bottom {
+          flex-direction: column;
+        }
+        .webinar-chevron {
+          display: none;
+        }
+        .footer-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 480px) {
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <!-- ========================================================================
        1. STICKY TOP NAVIGATION BAR
        IMAGE REFERENCE: ./top-logo.PNG
        ======================================================================== -->
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner">
-      <a href="#top" class="brand-link" aria-label="Chaplaincy Innovation Lab Home">
-        <img src="./top-logo.PNG" alt="Chaplaincy Innovation Lab" class="brand-logo-img" />
-      </a>
-
-      <!-- Desktop Horizontal Navigation -->
-      <nav class="desktop-nav" aria-label="Main Navigation">
-        <ul class="nav-list">
-          <!-- About -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label">About</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#mission-vision" class="dropdown-link">Mission &amp; Vision</a></div>
-              <div class="dropdown-entry"><a href="#our-team" class="dropdown-link">Our Team</a></div>
-              <div class="dropdown-entry"><a href="#advisory-board" class="dropdown-link">Advisory Board</a></div>
-              <div class="dropdown-entry"><a href="#partners-funders" class="dropdown-link">Partners &amp; Funders</a></div>
-              <div class="dropdown-entry"><a href="#contact-us" class="dropdown-link">Contact Us</a></div>
-            </div>
-          </li>
-
-          <!-- Programs -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label">Programs</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#webinars-workshops" class="dropdown-link">Webinars &amp; Workshops</a></div>
-              <div class="dropdown-entry"><a href="#learning-cohorts" class="dropdown-link">Learning Cohorts</a></div>
-              <div class="dropdown-entry"><a href="#mentoring-network" class="dropdown-link">Mentoring Network</a></div>
-              <div class="dropdown-entry"><a href="#leadership-development" class="dropdown-link">Leadership Development</a></div>
-            </div>
-          </li>
-
-          <!-- Events -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label">Events</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#upcoming-events" class="dropdown-link">Upcoming Events</a></div>
-              <div class="dropdown-entry"><a href="#annual-conferences" class="dropdown-link">Annual Conferences</a></div>
-              <div class="dropdown-entry"><a href="#webinar-archive" class="dropdown-link">Webinar Archive</a></div>
-            </div>
-          </li>
-
-          <!-- Projects -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label">Projects</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#educating-effective-chaplains" class="dropdown-link">Educating Effective Chaplains</a></div>
-              <div class="dropdown-entry"><a href="#mapping-the-field" class="dropdown-link">Mapping the Field</a></div>
-              <div class="dropdown-entry"><a href="#spiritual-care-research" class="dropdown-link">Spiritual Care Research</a></div>
-              <div class="dropdown-entry"><a href="#health-well-being" class="dropdown-link">Health &amp; Well-Being</a></div>
-            </div>
-          </li>
-
-          <!-- Education -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label">Education</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#getting-started" class="dropdown-link">Getting Started as a Chaplain</a></div>
-              <div class="dropdown-entry"><a href="#cpe" class="dropdown-link">Clinical Pastoral Education</a></div>
-              <div class="dropdown-entry"><a href="#degree-programs" class="dropdown-link">Degree Programs</a></div>
-              <div class="dropdown-entry"><a href="#for-educators" class="dropdown-link">For Educators</a></div>
-            </div>
-          </li>
-
-          <!-- Resources (Active with Pink Underline & Exact 13-Item Dropdown) -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label active">Resources</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#top" class="dropdown-link active">21st-Century Spiritual Care</a></div>
-
-              <div class="dropdown-entry">
-                <a href="#by-faith-tradition" class="dropdown-link">
-                  <span>By Faith Tradition</span>
-                  <svg class="sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="submenu-panel">
-                  <a href="#buddhist" class="submenu-link">Buddhist</a>
-                  <a href="#christian" class="submenu-link">Christian</a>
-                  <a href="#hindu" class="submenu-link">Hindu</a>
-                  <a href="#humanist" class="submenu-link">Humanist</a>
-                  <a href="#jewish" class="submenu-link">Jewish</a>
-                  <a href="#muslim" class="submenu-link">Muslim</a>
-                </div>
-              </div>
-
-              <div class="dropdown-entry">
-                <a href="#by-sector" class="dropdown-link">
-                  <span>By Sector</span>
-                  <svg class="sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="submenu-panel">
-                  <a href="#healthcare" class="submenu-link">Healthcare</a>
-                  <a href="#higher-education" class="submenu-link">Higher Education</a>
-                  <a href="#military" class="submenu-link">Military</a>
-                  <a href="#corrections" class="submenu-link">Corrections</a>
-                  <a href="#community" class="submenu-link">Community</a>
-                </div>
-              </div>
-
-              <div class="dropdown-entry">
-                <a href="#careers" class="dropdown-link">
-                  <span>Careers</span>
-                  <svg class="sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="submenu-panel">
-                  <a href="#job-board" class="submenu-link">Job Board</a>
-                  <a href="#career-pathways" class="submenu-link">Career Pathways</a>
-                  <a href="#interview-guides" class="submenu-link">Interview Guides</a>
-                </div>
-              </div>
-
-              <div class="dropdown-entry"><a href="#chaplains-of-color" class="dropdown-link">Chaplains of Color</a></div>
-              <div class="dropdown-entry"><a href="#chaplains-corner" class="dropdown-link">Chaplains' Corner</a></div>
-              <div class="dropdown-entry"><a href="#ebooks" class="dropdown-link">eBooks</a></div>
-              <div class="dropdown-entry"><a href="#endorsers" class="dropdown-link">Endorsers</a></div>
-              <div class="dropdown-entry"><a href="#field-guide" class="dropdown-link">Field Guide for Aspiring Chaplains</a></div>
-
-              <div class="dropdown-entry">
-                <a href="#for-educators" class="dropdown-link">
-                  <span>For Educators</span>
-                  <svg class="sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="submenu-panel">
-                  <a href="#adaptable-syllabi" class="submenu-link">Adaptable Syllabi</a>
-                  <a href="#case-studies" class="submenu-link">Case Studies</a>
-                  <a href="#fact-sheets" class="submenu-link">Fact Sheets</a>
-                </div>
-              </div>
-
-              <div class="dropdown-entry">
-                <a href="#for-students" class="dropdown-link">
-                  <span>For Students</span>
-                  <svg class="sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="submenu-panel">
-                  <a href="#training-guide" class="submenu-link">Training Guide</a>
-                  <a href="#scholarships" class="submenu-link">Scholarships</a>
-                  <a href="#cpe-prep" class="submenu-link">CPE Preparation</a>
-                </div>
-              </div>
-
-              <div class="dropdown-entry"><a href="#professional-organizations" class="dropdown-link">Professional Organizations</a></div>
-
-              <div class="dropdown-entry">
-                <a href="#research" class="dropdown-link">
-                  <span>Research</span>
-                  <svg class="sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="submenu-panel">
-                  <a href="#publications" class="submenu-link">Publications</a>
-                  <a href="#white-papers" class="submenu-link">White Papers</a>
-                  <a href="#research-grants" class="submenu-link">Research Grants</a>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <!-- News -->
-          <li class="nav-item">
-            <button type="button" class="nav-trigger">
-              <span class="nav-label">News</span>
-              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="dropdown-panel">
-              <div class="dropdown-entry"><a href="#latest-news" class="dropdown-link">Latest News</a></div>
-              <div class="dropdown-entry"><a href="#in-the-media" class="dropdown-link">In the Media</a></div>
-              <div class="dropdown-entry"><a href="#newsletter-archive" class="dropdown-link">Newsletter Archive</a></div>
-            </div>
-          </li>
-        </ul>
-
-        <!-- Log In Button (#002d6e -> hover #8a1a9c) -->
-        <button type="button" class="cil-login-btn" data-open-modal="loginModal">Log In</button>
-
-        <!-- Search Icon Toggle -->
-        <button type="button" id="searchToggleBtn" class="icon-btn" aria-label="Toggle site search" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-        </button>
-      </nav>
-
-      <!-- Mobile Controls -->
-      <div class="mobile-controls">
-        <button type="button" class="cil-login-btn" style="padding: 7px 12px; font-size: 12px;" data-open-modal="loginModal">Log In</button>
-        <button type="button" id="mobileMenuBtn" class="icon-btn" aria-label="Toggle navigation menu">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Collapsible Search Bar -->
-    <div class="search-bar" id="searchBar">
-      <form class="search-form" id="searchForm">
-        <input
-          type="text"
-          id="searchInput"
-          class="search-input"
-          placeholder="Search resources, webinars, case studies, and publications..."
-        />
-        <button type="submit" class="cil-login-btn" style="padding: 8px 14px; font-size: 12px;">Search</button>
-        <button type="button" id="searchCloseBtn" class="icon-btn" aria-label="Close search">&times;</button>
-      </form>
-      <div class="search-notice" id="searchNotice"></div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-drawer" id="mobileDrawer">
-      <a href="#about">About</a>
-      <a href="#programs">Programs</a>
-      <a href="#events">Events</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#resources" class="active">Resources</a>
-      <a href="#news">News</a>
-    </div>
-  </header>
-
-  <!-- ========================================================================
-       2. HERO BANNER
-       ======================================================================== -->
-  <section class="hero-banner">
-    <h1 class="hero-title">Chaplaincy and Spiritual Care in the 21st Century</h1>
-  </section>
-
-  <!-- ========================================================================
-       3. TWO-COLUMN MAIN CONTENT (~65% Left / ~35% Right)
-       ======================================================================== -->
-  <main class="main-container">
-    <div class="content-grid">
-      <!-- LEFT COLUMN (~65%) -->
-      <article>
-        <!-- Centered Pink "Order here" Button (#c91a76 -> hover #002d6e) -->
-        <div class="order-btn-row">
-          <button type="button" class="cil-order-btn" data-open-modal="orderModal">Order here</button>
-        </div>
-
-        <p class="body-copy">
-          As part of the Lab’s project,
-          <a href="#educating-effective-chaplains" class="pink-link">Educating Effective Chaplains</a>,
-          Wendy Cadge and Shelly Rambo have convened national leaders in spiritual care practice
-          and education to present a landmark textbook for chaplaincy educators.
-          <em>Chaplaincy and Spiritual Care in the Twenty-First Century</em> offers both an
-          overview of contemporary chaplaincy as well as a framework for what chaplains in
-          training need to know in order to serve others.
-        </p>
-
-        <p class="body-copy">
-          With support from the
-          <a href="#henry-luce-foundation" class="pink-link">Henry Luce Foundation</a>,
-          <em>Chaplaincy and Spiritual Care in the Twenty-First Century</em> helps educators
-          prepare chaplains for the day-to-day reality of their work. The book answers key
-          questions like “How should chaplains navigate organizations? What should chaplains do
-          when confronted by differential power dynamics? How can chaplains foster meaningful
-          interpersonal relations with individuals of all backgrounds while remaining grounded in
-          the chaplains’ own traditions?”
-        </p>
-
-        <p class="body-copy">
-          This groundbreaking textbook covers a wide range of topics from numerous leaders in the
-          field, covering the background of chaplaincy, meaning-making, interpersonal competencies,
-          and organizational competencies:
-        </p>
-
-        <ul class="chapter-list">
-          <li>Chaplaincy in the United States: A Short History (Ronit Stahl)</li>
-          <li>Chaplaincy Work and Preparation across Sectors (Taylor Paige Winfield)</li>
-          <li>Meaning Making in Chaplaincy Practice: Presence, Assessment, and Interventions (Dagmar Grefe, Pamela McCarroll, and Bilal Ansari)</li>
-          <li>Leading and Facilitating Spiritual Reflection (Victor Gabriel and Duane Bidwell)</li>
-          <li>Meaning Making through Ritual and Public Leadership (Rochelle Robins and Danielle Tumminio Hansen)</li>
-          <li>Interpersonal Competencies for Cultivating Spiritual Trust (Carrie Doehring and Allison Kestenbaum)</li>
-          <li>Interpersonal Competencies in Spiritual Care (Thomas St. James O’Connor and Michelle Kirby)</li>
-          <li>Interpersonal Competence in Contextualizing Power Dynamics in Socially Just Spiritual Care (Richard Coble and Mychal Springer)</li>
-          <li>Facilitating Resilience: Chaplaincy as a Catalyst for Organizational Well-Being (Nathan White)</li>
-        </ul>
-
-        <!-- FREE Webinar June 15, 2pm ET Promotional Banner -->
-        <div class="webinar-wrap">
-          <button type="button" class="webinar-trigger" data-open-modal="orderModal" aria-label="FREE Webinar June 15, 2pm ET">
-            <div class="webinar-card">
-              <div class="webinar-top">
-                <div>
-                  <div class="webinar-kicker">Join the conversation with</div>
-                  <div class="webinar-heading">editors &amp; contributors!</div>
-                </div>
-              </div>
-              <div class="webinar-bottom">
-                <div class="webinar-magenta">
-                  <div class="webinar-date">FREE Webinar June 15, 2pm ET</div>
-                  <div class="webinar-url">ChaplaincyInnovation.org</div>
-                  <div class="webinar-chevron"></div>
-                </div>
-                <div class="webinar-logo-panel">
-                  <!-- IMAGE REFERENCE: ./top-logo.PNG -->
-                  <img src="./top-logo.PNG" alt="Chaplaincy Innovation Lab" class="webinar-logo-img" />
-                </div>
-              </div>
-            </div>
-          </button>
-        </div>
-
-        <hr class="section-divider" />
-
-        <!-- Boston University School of Theology Video Section -->
-        <div>
-          <p class="body-copy">
-            The book was presented at Boston University School of Theology on November 2, 2022;
-            that event can be viewed here:
-          </p>
-
-          <button
-            type="button"
-            class="video-trigger"
-            data-open-modal="videoModal"
-            aria-label="Play Boston University School of Theology Faculty Book Review video"
-          >
-            <!-- IMAGE REFERENCE: ./video.jpg -->
-            <img
-              src="./video.jpg"
-              alt="Boston University School of Theology — November 2, 2022 Faculty Book Review"
-              class="video-img"
-            />
-          </button>
-        </div>
-      </article>
-
-      <!-- RIGHT SIDEBAR COLUMN (~35%) -->
-      <aside class="sidebar">
-        <div class="testimonial">
-          <div>“Really wonderful. Beautifully published!”</div>
-          <div class="testimonial-author">-LG, Hospital Chaplain</div>
-        </div>
-
-        <!-- Clickable Book Cover — IMAGE REFERENCE: ./book-cover.jpg -->
-        <button
-          type="button"
-          class="book-trigger"
-          data-open-modal="orderModal"
-          aria-label="Order Chaplaincy and Spiritual Care in the Twenty-First Century"
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a
+          href="#top"
+          class="brand-link"
+          aria-label="Chaplaincy Innovation Lab Home"
         >
           <img
-            src="./book-cover.jpg"
-            alt="Chaplaincy and Spiritual Care in the Twenty-First Century: An Introduction, Edited by Wendy Cadge &amp; Shelly Rambo"
-            class="book-img"
+            src="./top-logo.PNG"
+            alt="Chaplaincy Innovation Lab"
+            class="brand-logo-img"
           />
-        </button>
+        </a>
 
-        <p class="book-caption">
-          Click the image above to order. Use discount code 01DAH40 for 40% off.
-        </p>
-
-        <div class="sidebar-divider"></div>
-
-        <!-- Two-Column Sidebar Resource Sub-Grid (Left & Right Halves of ./sidebar.PNG) -->
-        <div class="sidebar-subgrid">
-          <!-- Left Resource Card -->
-          <div class="resource-card">
-            <a href="#companion-case-studies" class="resource-link">
-              <h2 class="resource-title">Companion Case Studies in Spiritual Care</h2>
-              <!-- IMAGE REFERENCE: ./sidebar.PNG (Left Half) -->
-              <div class="sidebar-crop-box">
-                <img
-                  src="./sidebar.PNG"
-                  alt="Introducing CIL — Case Studies"
-                  class="sidebar-crop-img sidebar-crop-left"
-                />
+        <!-- Desktop Horizontal Navigation -->
+        <nav class="desktop-nav" aria-label="Main Navigation">
+          <ul class="nav-list">
+            <!-- About -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label">About</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#mission-vision" class="dropdown-link"
+                    >Mission &amp; Vision</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#our-team" class="dropdown-link">Our Team</a>
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#advisory-board" class="dropdown-link"
+                    >Advisory Board</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#partners-funders" class="dropdown-link"
+                    >Partners &amp; Funders</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#contact-us" class="dropdown-link">Contact Us</a>
+                </div>
               </div>
-            </a>
-            <p class="resource-desc">
-              Check out four interactive
-              <a href="#case-studies" class="pink-link" style="font-weight: 700;">case studies</a>
-              that illustrate key themes of the textbook. Anyone can explore these free case
-              studies, which each take about 30 minutes to complete.
-            </p>
-          </div>
+            </li>
 
-          <!-- Right Resource Card -->
-          <div class="resource-card">
-            <a href="#materials-for-educators" class="resource-link">
-              <h2 class="resource-title">Materials for Educators</h2>
-              <!-- IMAGE REFERENCE: ./sidebar.PNG (Right Half) -->
-              <div class="sidebar-crop-box">
-                <img
-                  src="./sidebar.PNG"
-                  alt="Materials for Educators — Library Bookshelves"
-                  class="sidebar-crop-img sidebar-crop-right"
-                />
+            <!-- Programs -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label">Programs</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#webinars-workshops" class="dropdown-link"
+                    >Webinars &amp; Workshops</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#learning-cohorts" class="dropdown-link"
+                    >Learning Cohorts</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#mentoring-network" class="dropdown-link"
+                    >Mentoring Network</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#leadership-development" class="dropdown-link"
+                    >Leadership Development</a
+                  >
+                </div>
               </div>
-            </a>
-            <p class="resource-desc">
-              We also offer a set of materials created specifically for chaplaincy
-              <a href="#educators" class="pink-link" style="font-weight: 700;">educators</a>,
-              including these case studies as well as a fact sheet on spiritual care, adaptable
-              syllabi, eBooks, webinars, and more.
-            </p>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </main>
+            </li>
 
-  <!-- ========================================================================
-       4. FOOTER & COPYRIGHT BAR
-       ======================================================================== -->
-  <footer class="site-footer">
-    <div class="footer-upper">
-      <div class="footer-grid">
-        <!-- Col 1: Logo & Contact -->
-        <div class="footer-col">
-          <!-- IMAGE REFERENCE: ./top-logo.PNG -->
-          <img src="./top-logo.PNG" alt="Chaplaincy Innovation Lab" class="footer-logo-img" />
-          <a href="mailto:info@chaplaincyinnovation.org" class="footer-contact-link">
-            info@chaplaincyinnovation.org
-          </a>
-          <a href="tel:8122692370" class="footer-contact-link">(812) 269-2370</a>
-        </div>
+            <!-- Events -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label">Events</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#upcoming-events" class="dropdown-link"
+                    >Upcoming Events</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#annual-conferences" class="dropdown-link"
+                    >Annual Conferences</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#webinar-archive" class="dropdown-link"
+                    >Webinar Archive</a
+                  >
+                </div>
+              </div>
+            </li>
 
-        <!-- Col 2: Current -->
-        <div class="footer-col">
-          <h3 class="footer-heading">Current</h3>
-          <ul class="footer-links">
-            <li><a href="#webinars">Webinars</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <!-- Projects -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label">Projects</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#educating-effective-chaplains" class="dropdown-link"
+                    >Educating Effective Chaplains</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#mapping-the-field" class="dropdown-link"
+                    >Mapping the Field</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#spiritual-care-research" class="dropdown-link"
+                    >Spiritual Care Research</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#health-well-being" class="dropdown-link"
+                    >Health &amp; Well-Being</a
+                  >
+                </div>
+              </div>
+            </li>
+
+            <!-- Education -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label">Education</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#getting-started" class="dropdown-link"
+                    >Getting Started as a Chaplain</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#cpe" class="dropdown-link"
+                    >Clinical Pastoral Education</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#degree-programs" class="dropdown-link"
+                    >Degree Programs</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#for-educators" class="dropdown-link"
+                    >For Educators</a
+                  >
+                </div>
+              </div>
+            </li>
+
+            <!-- Resources (Active with Pink Underline & Exact 13-Item Dropdown) -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label active">Resources</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#top" class="dropdown-link active"
+                    >21st-Century Spiritual Care</a
+                  >
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#by-faith-tradition" class="dropdown-link">
+                    <span>By Faith Tradition</span>
+                    <svg
+                      class="sub-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </a>
+                  <div class="submenu-panel">
+                    <a href="#buddhist" class="submenu-link">Buddhist</a>
+                    <a href="#christian" class="submenu-link">Christian</a>
+                    <a href="#hindu" class="submenu-link">Hindu</a>
+                    <a href="#humanist" class="submenu-link">Humanist</a>
+                    <a href="#jewish" class="submenu-link">Jewish</a>
+                    <a href="#muslim" class="submenu-link">Muslim</a>
+                  </div>
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#by-sector" class="dropdown-link">
+                    <span>By Sector</span>
+                    <svg
+                      class="sub-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </a>
+                  <div class="submenu-panel">
+                    <a href="#healthcare" class="submenu-link">Healthcare</a>
+                    <a href="#higher-education" class="submenu-link"
+                      >Higher Education</a
+                    >
+                    <a href="#military" class="submenu-link">Military</a>
+                    <a href="#corrections" class="submenu-link">Corrections</a>
+                    <a href="#community" class="submenu-link">Community</a>
+                  </div>
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#careers" class="dropdown-link">
+                    <span>Careers</span>
+                    <svg
+                      class="sub-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </a>
+                  <div class="submenu-panel">
+                    <a href="#job-board" class="submenu-link">Job Board</a>
+                    <a href="#career-pathways" class="submenu-link"
+                      >Career Pathways</a
+                    >
+                    <a href="#interview-guides" class="submenu-link"
+                      >Interview Guides</a
+                    >
+                  </div>
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#chaplains-of-color" class="dropdown-link"
+                    >Chaplains of Color</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#chaplains-corner" class="dropdown-link"
+                    >Chaplains' Corner</a
+                  >
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#ebooks" class="dropdown-link">eBooks</a>
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#endorsers" class="dropdown-link">Endorsers</a>
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#field-guide" class="dropdown-link"
+                    >Field Guide for Aspiring Chaplains</a
+                  >
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#for-educators" class="dropdown-link">
+                    <span>For Educators</span>
+                    <svg
+                      class="sub-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </a>
+                  <div class="submenu-panel">
+                    <a href="#adaptable-syllabi" class="submenu-link"
+                      >Adaptable Syllabi</a
+                    >
+                    <a href="#case-studies" class="submenu-link"
+                      >Case Studies</a
+                    >
+                    <a href="#fact-sheets" class="submenu-link">Fact Sheets</a>
+                  </div>
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#for-students" class="dropdown-link">
+                    <span>For Students</span>
+                    <svg
+                      class="sub-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </a>
+                  <div class="submenu-panel">
+                    <a href="#training-guide" class="submenu-link"
+                      >Training Guide</a
+                    >
+                    <a href="#scholarships" class="submenu-link"
+                      >Scholarships</a
+                    >
+                    <a href="#cpe-prep" class="submenu-link">CPE Preparation</a>
+                  </div>
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#professional-organizations" class="dropdown-link"
+                    >Professional Organizations</a
+                  >
+                </div>
+
+                <div class="dropdown-entry">
+                  <a href="#research" class="dropdown-link">
+                    <span>Research</span>
+                    <svg
+                      class="sub-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </a>
+                  <div class="submenu-panel">
+                    <a href="#publications" class="submenu-link"
+                      >Publications</a
+                    >
+                    <a href="#white-papers" class="submenu-link"
+                      >White Papers</a
+                    >
+                    <a href="#research-grants" class="submenu-link"
+                      >Research Grants</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- News -->
+            <li class="nav-item">
+              <button type="button" class="nav-trigger">
+                <span class="nav-label">News</span>
+                <svg
+                  class="nav-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="dropdown-panel">
+                <div class="dropdown-entry">
+                  <a href="#latest-news" class="dropdown-link">Latest News</a>
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#in-the-media" class="dropdown-link">In the Media</a>
+                </div>
+                <div class="dropdown-entry">
+                  <a href="#newsletter-archive" class="dropdown-link"
+                    >Newsletter Archive</a
+                  >
+                </div>
+              </div>
+            </li>
           </ul>
-        </div>
 
-        <!-- Col 3: Training -->
-        <div class="footer-col">
-          <h3 class="footer-heading">Training</h3>
-          <ul class="footer-links">
-            <li><a href="#getting-started">Getting Started as a Chaplain</a></li>
-            <li><a href="#clinical-training">Clinical Training Organizations</a></li>
-            <li><a href="#cpe">Clinical Pastoral Education</a></li>
-            <li><a href="#degree-programs">Degree Programs</a></li>
-          </ul>
-        </div>
+          <!-- Log In Button (#002d6e -> hover #8a1a9c) -->
+          <button
+            type="button"
+            class="cil-login-btn"
+            data-open-modal="loginModal"
+          >
+            Log In
+          </button>
 
-        <!-- Col 4: Resources -->
-        <div class="footer-col">
-          <h3 class="footer-heading">Resources</h3>
-          <ul class="footer-links">
-            <li><a href="#ebooks">eBooks</a></li>
-            <li><a href="#multimedia">Multimedia Resources</a></li>
-            <li><a href="#webinar-archive">Webinar Archive</a></li>
-            <li><a href="#privacy-policy">Privacy Policy</a></li>
-          </ul>
+          <div id="react-modal-root"></div>
+
+          <!-- Search Icon Toggle -->
+          <button
+            type="button"
+            id="searchToggleBtn"
+            class="icon-btn"
+            aria-label="Toggle site search"
+            aria-expanded="false"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </nav>
+
+        <!-- Mobile Controls -->
+        <div class="mobile-controls">
+          <button
+            type="button"
+            class="cil-login-btn"
+            style="padding: 7px 12px; font-size: 12px"
+            data-open-modal="loginModal"
+          >
+            Log In
+          </button>
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            class="icon-btn"
+            aria-label="Toggle navigation menu"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
         </div>
       </div>
-    </div>
 
-    <div class="footer-copyright" id="footerCopyright">
-      <span>© Copyright 2026. All Rights Reserved</span>
-      <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Scroll back to top">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="18 15 12 9 6 15"></polyline>
+      <!-- Collapsible Search Bar -->
+      <div class="search-bar" id="searchBar">
+        <form class="search-form" id="searchForm">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search resources, webinars, case studies, and publications..."
+          />
+          <button
+            type="submit"
+            class="cil-login-btn"
+            style="padding: 8px 14px; font-size: 12px"
+          >
+            Search
+          </button>
+          <button
+            type="button"
+            id="searchCloseBtn"
+            class="icon-btn"
+            aria-label="Close search"
+          >
+            &times;
+          </button>
+        </form>
+        <div class="search-notice" id="searchNotice"></div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobileDrawer">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#events">Events</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#resources" class="active">Resources</a>
+        <a href="#news">News</a>
+      </div>
+    </header>
+
+    <!-- ========================================================================
+       2. HERO BANNER
+       ======================================================================== -->
+    <section class="hero-banner">
+      <h1 class="hero-title">
+        Chaplaincy and Spiritual Care in the 21st Century
+      </h1>
+    </section>
+
+    <!-- ========================================================================
+       3. TWO-COLUMN MAIN CONTENT (~65% Left / ~35% Right)
+       ======================================================================== -->
+    <main class="main-container">
+      <div class="content-grid">
+        <!-- LEFT COLUMN (~65%) -->
+        <article>
+          <!-- Centered Pink "Order here" Button (#c91a76 -> hover #002d6e) -->
+          <div class="order-btn-row">
+            <button
+              type="button"
+              class="cil-order-btn"
+              data-open-modal="orderModal"
+            >
+              Order here
+            </button>
+          </div>
+
+          <p class="body-copy">
+            As part of the Lab’s project,
+            <a href="#educating-effective-chaplains" class="pink-link"
+              >Educating Effective Chaplains</a
+            >, Wendy Cadge and Shelly Rambo have convened national leaders in
+            spiritual care practice and education to present a landmark textbook
+            for chaplaincy educators.
+            <em>Chaplaincy and Spiritual Care in the Twenty-First Century</em>
+            offers both an overview of contemporary chaplaincy as well as a
+            framework for what chaplains in training need to know in order to
+            serve others.
+          </p>
+
+          <p class="body-copy">
+            With support from the
+            <a href="#henry-luce-foundation" class="pink-link"
+              >Henry Luce Foundation</a
+            >,
+            <em>Chaplaincy and Spiritual Care in the Twenty-First Century</em>
+            helps educators prepare chaplains for the day-to-day reality of
+            their work. The book answers key questions like “How should
+            chaplains navigate organizations? What should chaplains do when
+            confronted by differential power dynamics? How can chaplains foster
+            meaningful interpersonal relations with individuals of all
+            backgrounds while remaining grounded in the chaplains’ own
+            traditions?”
+          </p>
+
+          <p class="body-copy">
+            This groundbreaking textbook covers a wide range of topics from
+            numerous leaders in the field, covering the background of
+            chaplaincy, meaning-making, interpersonal competencies, and
+            organizational competencies:
+          </p>
+
+          <ul class="chapter-list">
+            <li>
+              Chaplaincy in the United States: A Short History (Ronit Stahl)
+            </li>
+            <li>
+              Chaplaincy Work and Preparation across Sectors (Taylor Paige
+              Winfield)
+            </li>
+            <li>
+              Meaning Making in Chaplaincy Practice: Presence, Assessment, and
+              Interventions (Dagmar Grefe, Pamela McCarroll, and Bilal Ansari)
+            </li>
+            <li>
+              Leading and Facilitating Spiritual Reflection (Victor Gabriel and
+              Duane Bidwell)
+            </li>
+            <li>
+              Meaning Making through Ritual and Public Leadership (Rochelle
+              Robins and Danielle Tumminio Hansen)
+            </li>
+            <li>
+              Interpersonal Competencies for Cultivating Spiritual Trust (Carrie
+              Doehring and Allison Kestenbaum)
+            </li>
+            <li>
+              Interpersonal Competencies in Spiritual Care (Thomas St. James
+              O’Connor and Michelle Kirby)
+            </li>
+            <li>
+              Interpersonal Competence in Contextualizing Power Dynamics in
+              Socially Just Spiritual Care (Richard Coble and Mychal Springer)
+            </li>
+            <li>
+              Facilitating Resilience: Chaplaincy as a Catalyst for
+              Organizational Well-Being (Nathan White)
+            </li>
+          </ul>
+
+          <!-- FREE Webinar June 15, 2pm ET Promotional Banner -->
+          <div class="webinar-wrap">
+            <button
+              type="button"
+              class="webinar-trigger"
+              data-open-modal="orderModal"
+              aria-label="FREE Webinar June 15, 2pm ET"
+            >
+              <div class="webinar-card">
+                <div class="webinar-top">
+                  <div>
+                    <div class="webinar-kicker">Join the conversation with</div>
+                    <div class="webinar-heading">
+                      editors &amp; contributors!
+                    </div>
+                  </div>
+                </div>
+                <div class="webinar-bottom">
+                  <div class="webinar-magenta">
+                    <div class="webinar-date">FREE Webinar June 15, 2pm ET</div>
+                    <div class="webinar-url">ChaplaincyInnovation.org</div>
+                    <div class="webinar-chevron"></div>
+                  </div>
+                  <div class="webinar-logo-panel">
+                    <!-- IMAGE REFERENCE: ./top-logo.PNG -->
+                    <img
+                      src="./top-logo.PNG"
+                      alt="Chaplaincy Innovation Lab"
+                      class="webinar-logo-img"
+                    />
+                  </div>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <hr class="section-divider" />
+
+          <!-- Boston University School of Theology Video Section -->
+          <div>
+            <p class="body-copy">
+              The book was presented at Boston University School of Theology on
+              November 2, 2022; that event can be viewed here:
+            </p>
+
+            <button
+              type="button"
+              class="video-trigger"
+              data-open-modal="videoModal"
+              aria-label="Play Boston University School of Theology Faculty Book Review video"
+            >
+              <!-- IMAGE REFERENCE: ./video.PNG -->
+              <img
+                src="./video.PNG"
+                alt="Boston University School of Theology — November 2, 2022 Faculty Book Review"
+                class="video-img"
+              />
+            </button>
+          </div>
+        </article>
+
+        <!-- RIGHT SIDEBAR COLUMN (~35%) -->
+        <aside class="sidebar">
+          <div class="testimonial">
+            <div>“Really wonderful. Beautifully published!”</div>
+            <div class="testimonial-author">-LG, Hospital Chaplain</div>
+          </div>
+
+          <!-- Clickable Book Cover — IMAGE REFERENCE: ./book-cover.PNG -->
+          <button
+            type="button"
+            class="book-trigger"
+            data-open-modal="orderModal"
+            aria-label="Order Chaplaincy and Spiritual Care in the Twenty-First Century"
+          >
+            <img
+              src="./book-cover.PNG"
+              alt="Chaplaincy and Spiritual Care in the Twenty-First Century: An Introduction, Edited by Wendy Cadge &amp; Shelly Rambo"
+              class="book-img"
+            />
+          </button>
+
+          <p class="book-caption">
+            Click the image above to order. Use discount code 01DAH40 for 40%
+            off.
+          </p>
+
+          <div class="sidebar-divider"></div>
+
+          <!-- Two-Column Sidebar Resource Sub-Grid (Left & Right Halves of ./sidebar.PNG) -->
+          <div class="sidebar-subgrid">
+            <!-- Left Resource Card -->
+            <div class="resource-card">
+              <a href="#companion-case-studies" class="resource-link">
+                <h2 class="resource-title">
+                  Companion Case Studies in Spiritual Care
+                </h2>
+                <!-- IMAGE REFERENCE: ./sidebar.PNG (Left Half) -->
+                <div class="sidebar-crop-box">
+                  <img
+                    src="./sidebar.PNG"
+                    alt="Introducing CIL — Case Studies"
+                    class="sidebar-crop-img sidebar-crop-left"
+                  />
+                </div>
+              </a>
+              <p class="resource-desc">
+                Check out four interactive
+                <a
+                  href="#case-studies"
+                  class="pink-link"
+                  style="font-weight: 700"
+                  >case studies</a
+                >
+                that illustrate key themes of the textbook. Anyone can explore
+                these free case studies, which each take about 30 minutes to
+                complete.
+              </p>
+            </div>
+
+            <!-- Right Resource Card -->
+            <div class="resource-card">
+              <a href="#materials-for-educators" class="resource-link">
+                <h2 class="resource-title">Materials for Educators</h2>
+                <!-- IMAGE REFERENCE: ./sidebar.PNG (Right Half) -->
+                <div class="sidebar-crop-box">
+                  <img
+                    src="./sidebar.PNG"
+                    alt="Materials for Educators — Library Bookshelves"
+                    class="sidebar-crop-img sidebar-crop-right"
+                  />
+                </div>
+              </a>
+              <p class="resource-desc">
+                We also offer a set of materials created specifically for
+                chaplaincy
+                <a href="#educators" class="pink-link" style="font-weight: 700"
+                  >educators</a
+                >, including these case studies as well as a fact sheet on
+                spiritual care, adaptable syllabi, eBooks, webinars, and more.
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ========================================================================
+       4. FOOTER & COPYRIGHT BAR
+       ======================================================================== -->
+    <footer class="site-footer">
+      <div class="footer-upper">
+        <div class="footer-grid">
+          <!-- Col 1: Logo & Contact -->
+          <div class="footer-col">
+            <!-- IMAGE REFERENCE: ./top-logo.PNG -->
+            <img
+              src="./top-logo.PNG"
+              alt="Chaplaincy Innovation Lab"
+              class="footer-logo-img"
+            />
+            <a
+              href="mailto:info@chaplaincyinnovation.org"
+              class="footer-contact-link"
+            >
+              info@chaplaincyinnovation.org
+            </a>
+            <a href="tel:8122692370" class="footer-contact-link"
+              >(812) 269-2370</a
+            >
+          </div>
+
+          <!-- Col 2: Current -->
+          <div class="footer-col">
+            <h3 class="footer-heading">Current</h3>
+            <ul class="footer-links">
+              <li><a href="#webinars">Webinars</a></li>
+              <li><a href="#projects">Projects</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Training -->
+          <div class="footer-col">
+            <h3 class="footer-heading">Training</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#getting-started">Getting Started as a Chaplain</a>
+              </li>
+              <li>
+                <a href="#clinical-training">Clinical Training Organizations</a>
+              </li>
+              <li><a href="#cpe">Clinical Pastoral Education</a></li>
+              <li><a href="#degree-programs">Degree Programs</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Resources -->
+          <div class="footer-col">
+            <h3 class="footer-heading">Resources</h3>
+            <ul class="footer-links">
+              <li><a href="#ebooks">eBooks</a></li>
+              <li><a href="#multimedia">Multimedia Resources</a></li>
+              <li><a href="#webinar-archive">Webinar Archive</a></li>
+              <li><a href="#privacy-policy">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright" id="footerCopyright">
+        <span>© Copyright 2026. All Rights Reserved</span>
+        <button
+          type="button"
+          id="backToTopBtn"
+          class="back-to-top"
+          aria-label="Scroll back to top"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </button>
+      </div>
+    </footer>
+
+    <!-- ========================================================================
+       5. FIXED COOKIE CONSENT BAR
+       ======================================================================== -->
+    <div
+      class="cookie-bar"
+      id="cookieBar"
+      role="region"
+      aria-label="Cookie Consent"
+    >
+      <p class="cookie-text">
+        We use cookies to ensure that we give you the best experience on our
+        website. If you continue to use this site you consent to our use of
+        cookies.
+      </p>
+      <button type="button" class="cookie-ok-btn" id="cookieOkBtn">Ok</button>
+      <button
+        type="button"
+        class="cookie-close-btn"
+        id="cookieCloseBtn"
+        aria-label="Dismiss cookie notice"
+      >
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
       </button>
     </div>
-  </footer>
 
-  <!-- ========================================================================
-       5. FIXED COOKIE CONSENT BAR
-       ======================================================================== -->
-  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie Consent">
-    <p class="cookie-text">
-      We use cookies to ensure that we give you the best experience on our website. If you
-      continue to use this site you consent to our use of cookies.
-    </p>
-    <button type="button" class="cookie-ok-btn" id="cookieOkBtn">Ok</button>
-    <button type="button" class="cookie-close-btn" id="cookieCloseBtn" aria-label="Dismiss cookie notice">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
-  </div>
-
-  <!-- ========================================================================
+    <!-- ========================================================================
        6. INTERACTIVE MODALS (Order, Log In, Video Preview)
        ======================================================================== -->
-  <!-- Order Modal -->
-  <div class="modal-backdrop" id="orderModal">
-    <div class="modal-box">
-      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
-      <h3 class="modal-title">Order the Textbook</h3>
-      <p class="modal-text">
-        Order <em>Chaplaincy and Spiritual Care in the Twenty-First Century</em> and save 40%
-        using the discount code below:
-      </p>
-      <div class="discount-row">
-        <span class="discount-code">01DAH40</span>
-        <button type="button" class="copy-btn" id="copyCodeBtn">Copy Code</button>
-      </div>
-      <div class="modal-actions">
-        <button type="button" class="btn-ghost" data-close-modal>Close</button>
-        <button type="button" class="cil-order-btn" style="padding: 8px 16px; font-size: 12px;" data-close-modal>
-          Continue to Publisher
+    <!-- Order Modal -->
+    <div class="modal-backdrop" id="orderModal">
+      <div class="modal-box">
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal
+          aria-label="Close modal"
+        >
+          &times;
         </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Log In Modal -->
-  <div class="modal-backdrop" id="loginModal">
-    <div class="modal-box navy-top">
-      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
-      <h3 class="modal-title">Member Log In</h3>
-      <p class="modal-text" style="font-size: 12.5px;">
-        Sign in to access Chaplaincy Innovation Lab member resources.
-      </p>
-      <form id="loginForm">
-        <div class="form-group">
-          <label class="form-label" for="loginEmail">Email Address</label>
-          <input class="form-input" id="loginEmail" type="email" required placeholder="chaplain@example.org" />
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="loginPassword">Password</label>
-          <input class="form-input" id="loginPassword" type="password" required placeholder="••••••••" />
-        </div>
-        <div class="form-status" id="loginStatus">Signed in successfully.</div>
-        <div class="modal-actions">
-          <button type="button" class="btn-ghost" data-close-modal>Cancel</button>
-          <button type="submit" class="cil-login-btn" style="padding: 8px 16px; font-size: 12px;">Sign In</button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- Video Preview Modal -->
-  <div class="modal-backdrop" id="videoModal">
-    <div class="modal-box video-box">
-      <div class="video-modal-header">
-        <span>Boston University School of Theology — Faculty Book Review (Nov 2, 2022)</span>
-        <button type="button" class="btn-ghost" style="color: #94a3b8; padding: 2px 6px; font-size: 18px;" data-close-modal aria-label="Close modal">&times;</button>
-      </div>
-      <div class="video-modal-body">
-        <div class="play-circle">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-            <polygon points="6 4 20 12 6 20 6 4"></polygon>
-          </svg>
-        </div>
-        <h4 style="margin: 0 0 8px; color: #ffffff; font-family: 'Montserrat', sans-serif; font-size: 16px;">
-          Chaplaincy and Spiritual Care in the 21st Century
-        </h4>
-        <p style="margin: 0 auto 18px; max-width: 440px; font-size: 13px; line-height: 1.6; color: #94a3b8;">
-          Presented at Boston University School of Theology on November 2, 2022. Video playback is
-          simulated in this front-end replica.
+        <h3 class="modal-title">Order the Textbook</h3>
+        <p class="modal-text">
+          Order
+          <em>Chaplaincy and Spiritual Care in the Twenty-First Century</em> and
+          save 40% using the discount code below:
         </p>
-        <button type="button" class="cil-login-btn" style="font-size: 12px; padding: 8px 20px;" data-close-modal>
-          Close Preview
-        </button>
+        <div class="discount-row">
+          <span class="discount-code">01DAH40</span>
+          <button type="button" class="copy-btn" id="copyCodeBtn">
+            Copy Code
+          </button>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-ghost" data-close-modal>
+            Close
+          </button>
+          <button
+            type="button"
+            class="cil-order-btn"
+            style="padding: 8px 16px; font-size: 12px"
+            data-close-modal
+          >
+            Continue to Publisher
+          </button>
+        </div>
       </div>
     </div>
-  </div>
 
-  <!-- ========================================================================
+    <!-- Log In Modal -->
+    <div class="modal-backdrop" id="loginModal">
+      <div class="modal-box navy-top">
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal
+          aria-label="Close modal"
+        >
+          &times;
+        </button>
+        <h3 class="modal-title">Member Log In</h3>
+        <p class="modal-text" style="font-size: 12.5px">
+          Sign in to access Chaplaincy Innovation Lab member resources.
+        </p>
+        <form id="loginForm">
+          <div class="form-group">
+            <label class="form-label" for="loginEmail">Email Address</label>
+            <input
+              class="form-input"
+              id="loginEmail"
+              type="email"
+              required
+              placeholder="chaplain@example.org"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="loginPassword">Password</label>
+            <input
+              class="form-input"
+              id="loginPassword"
+              type="password"
+              required
+              placeholder="••••••••"
+            />
+          </div>
+          <div class="form-status" id="loginStatus">
+            Signed in successfully.
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-ghost" data-close-modal>
+              Cancel
+            </button>
+            <button
+              type="submit"
+              class="cil-login-btn"
+              style="padding: 8px 16px; font-size: 12px"
+            >
+              Sign In
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Video Preview Modal -->
+    <div class="modal-backdrop" id="videoModal">
+      <div class="modal-box video-box">
+        <div class="video-modal-header">
+          <span
+            >Boston University School of Theology — Faculty Book Review (Nov 2,
+            2022)</span
+          >
+          <button
+            type="button"
+            class="btn-ghost"
+            style="color: #94a3b8; padding: 2px 6px; font-size: 18px"
+            data-close-modal
+            aria-label="Close modal"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="video-modal-body">
+          <div class="play-circle">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="6 4 20 12 6 20 6 4"></polygon>
+            </svg>
+          </div>
+          <h4
+            style="
+              margin: 0 0 8px;
+              color: #ffffff;
+              font-family: &quot;Montserrat&quot;, sans-serif;
+              font-size: 16px;
+            "
+          >
+            Chaplaincy and Spiritual Care in the 21st Century
+          </h4>
+          <p
+            style="
+              margin: 0 auto 18px;
+              max-width: 440px;
+              font-size: 13px;
+              line-height: 1.6;
+              color: #94a3b8;
+            "
+          >
+            Presented at Boston University School of Theology on November 2,
+            2022. Video playback is simulated in this front-end replica.
+          </p>
+          <button
+            type="button"
+            class="cil-login-btn"
+            style="font-size: 12px; padding: 8px 20px"
+            data-close-modal
+          >
+            Close Preview
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
        JavaScript Interactions
        ======================================================================== -->
-  <script>
-    (function () {
-      'use strict';
+    <script>
+      (function () {
+        "use strict";
 
-      // Sticky header shadow on scroll
-      const siteHeader = document.getElementById('siteHeader');
-      window.addEventListener(
-        'scroll',
-        () => {
-          if (siteHeader) {
-            siteHeader.classList.toggle('scrolled', window.scrollY > 8);
-          }
-        },
-        { passive: true }
-      );
-
-      // Search bar toggle & submit
-      const searchToggleBtn = document.getElementById('searchToggleBtn');
-      const searchBar = document.getElementById('searchBar');
-      const searchCloseBtn = document.getElementById('searchCloseBtn');
-      const searchForm = document.getElementById('searchForm');
-      const searchInput = document.getElementById('searchInput');
-      const searchNotice = document.getElementById('searchNotice');
-
-      function setSearchOpen(open) {
-        if (!searchBar) return;
-        searchBar.classList.toggle('open', open);
-        if (searchToggleBtn) searchToggleBtn.setAttribute('aria-expanded', String(open));
-        if (open && searchInput) searchInput.focus();
-        if (!open && searchNotice) searchNotice.textContent = '';
-      }
-
-      if (searchToggleBtn) {
-        searchToggleBtn.addEventListener('click', () => {
-          setSearchOpen(!searchBar.classList.contains('open'));
-        });
-      }
-      if (searchCloseBtn) {
-        searchCloseBtn.addEventListener('click', () => setSearchOpen(false));
-      }
-      if (searchForm) {
-        searchForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const q = (searchInput.value || '').trim();
-          searchNotice.textContent = q
-            ? 'Showing demo search results for "' + q + '".'
-            : 'Enter a keyword to search Chaplaincy Innovation Lab resources.';
-        });
-      }
-
-      // Mobile menu toggle
-      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-      const mobileDrawer = document.getElementById('mobileDrawer');
-      if (mobileMenuBtn && mobileDrawer) {
-        mobileMenuBtn.addEventListener('click', () => {
-          mobileDrawer.classList.toggle('open');
-        });
-      }
-
-      // Modal open / close helpers
-      function closeAllModals() {
-        document.querySelectorAll('.modal-backdrop.open').forEach((m) => m.classList.remove('open'));
-      }
-
-      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const targetId = btn.getAttribute('data-open-modal');
-          const modal = document.getElementById(targetId);
-          if (modal) modal.classList.add('open');
-        });
-      });
-
-      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
-        btn.addEventListener('click', closeAllModals);
-      });
-
-      document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
-        backdrop.addEventListener('click', (e) => {
-          if (e.target === backdrop) closeAllModals();
-        });
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-          closeAllModals();
-          setSearchOpen(false);
-        }
-      });
-
-      // Copy discount code
-      const copyCodeBtn = document.getElementById('copyCodeBtn');
-      if (copyCodeBtn) {
-        copyCodeBtn.addEventListener('click', () => {
-          try {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-              navigator.clipboard.writeText('01DAH40');
-            } else {
-              const temp = document.createElement('input');
-              temp.value = '01DAH40';
-              document.body.appendChild(temp);
-              temp.select();
-              document.execCommand('copy');
-              document.body.removeChild(temp);
+        // Sticky header shadow on scroll
+        const siteHeader = document.getElementById("siteHeader");
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (siteHeader) {
+              siteHeader.classList.toggle("scrolled", window.scrollY > 8);
             }
-            copyCodeBtn.textContent = 'Copied!';
-            setTimeout(() => {
-              copyCodeBtn.textContent = 'Copy Code';
-            }, 2200);
-          } catch (err) {
-            console.error('Copy failed:', err);
+          },
+          { passive: true },
+        );
+
+        // Search bar toggle & submit
+        const searchToggleBtn = document.getElementById("searchToggleBtn");
+        const searchBar = document.getElementById("searchBar");
+        const searchCloseBtn = document.getElementById("searchCloseBtn");
+        const searchForm = document.getElementById("searchForm");
+        const searchInput = document.getElementById("searchInput");
+        const searchNotice = document.getElementById("searchNotice");
+
+        function setSearchOpen(open) {
+          if (!searchBar) return;
+          searchBar.classList.toggle("open", open);
+          if (searchToggleBtn)
+            searchToggleBtn.setAttribute("aria-expanded", String(open));
+          if (open && searchInput) searchInput.focus();
+          if (!open && searchNotice) searchNotice.textContent = "";
+        }
+
+        if (searchToggleBtn) {
+          searchToggleBtn.addEventListener("click", () => {
+            setSearchOpen(!searchBar.classList.contains("open"));
+          });
+        }
+        if (searchCloseBtn) {
+          searchCloseBtn.addEventListener("click", () => setSearchOpen(false));
+        }
+        if (searchForm) {
+          searchForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const q = (searchInput.value || "").trim();
+            searchNotice.textContent = q
+              ? 'Showing demo search results for "' + q + '".'
+              : "Enter a keyword to search Chaplaincy Innovation Lab resources.";
+          });
+        }
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileDrawer = document.getElementById("mobileDrawer");
+        if (mobileMenuBtn && mobileDrawer) {
+          mobileMenuBtn.addEventListener("click", () => {
+            mobileDrawer.classList.toggle("open");
+          });
+        }
+
+        // Modal open / close helpers
+        function closeAllModals() {
+          document
+            .querySelectorAll(".modal-backdrop.open")
+            .forEach((m) => m.classList.remove("open"));
+        }
+
+        document.querySelectorAll("[data-open-modal]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const targetId = btn.getAttribute("data-open-modal");
+            const modal = document.getElementById(targetId);
+            if (modal) modal.classList.add("open");
+          });
+        });
+
+        document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+          btn.addEventListener("click", closeAllModals);
+        });
+
+        document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+          backdrop.addEventListener("click", (e) => {
+            if (e.target === backdrop) closeAllModals();
+          });
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            closeAllModals();
+            setSearchOpen(false);
           }
         });
-      }
 
-      // Login form handler
-      const loginForm = document.getElementById('loginForm');
-      const loginStatus = document.getElementById('loginStatus');
-      if (loginForm && loginStatus) {
-        loginForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          loginStatus.classList.add('visible');
-          setTimeout(() => {
-            loginStatus.classList.remove('visible');
-            loginForm.reset();
-            closeAllModals();
-          }, 1200);
-        });
-      }
+        // Copy discount code
+        const copyCodeBtn = document.getElementById("copyCodeBtn");
+        if (copyCodeBtn) {
+          copyCodeBtn.addEventListener("click", () => {
+            try {
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText("01DAH40");
+              } else {
+                const temp = document.createElement("input");
+                temp.value = "01DAH40";
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand("copy");
+                document.body.removeChild(temp);
+              }
+              copyCodeBtn.textContent = "Copied!";
+              setTimeout(() => {
+                copyCodeBtn.textContent = "Copy Code";
+              }, 2200);
+            } catch (err) {
+              console.error("Copy failed:", err);
+            }
+          });
+        }
 
-      // Cookie consent dismissal
-      const cookieBar = document.getElementById('cookieBar');
-      const footerCopyright = document.getElementById('footerCopyright');
-      const backToTopBtn = document.getElementById('backToTopBtn');
+        // Login form handler
+        const loginForm = document.getElementById("loginForm");
+        const loginStatus = document.getElementById("loginStatus");
+        if (loginForm && loginStatus) {
+          loginForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            loginStatus.classList.add("visible");
+            setTimeout(() => {
+              loginStatus.classList.remove("visible");
+              loginForm.reset();
+              closeAllModals();
+            }, 1200);
+          });
+        }
 
-      function dismissCookieBar() {
-        if (cookieBar) cookieBar.classList.add('hidden');
-        if (footerCopyright) footerCopyright.classList.add('cookie-closed');
-        if (backToTopBtn) backToTopBtn.classList.add('cookie-closed');
-      }
+        // Cookie consent dismissal
+        const cookieBar = document.getElementById("cookieBar");
+        const footerCopyright = document.getElementById("footerCopyright");
+        const backToTopBtn = document.getElementById("backToTopBtn");
 
-      const cookieOkBtn = document.getElementById('cookieOkBtn');
-      const cookieCloseBtn = document.getElementById('cookieCloseBtn');
-      if (cookieOkBtn) cookieOkBtn.addEventListener('click', dismissCookieBar);
-      if (cookieCloseBtn) cookieCloseBtn.addEventListener('click', dismissCookieBar);
+        function dismissCookieBar() {
+          if (cookieBar) cookieBar.classList.add("hidden");
+          if (footerCopyright) footerCopyright.classList.add("cookie-closed");
+          if (backToTopBtn) backToTopBtn.classList.add("cookie-closed");
+        }
 
-      // Smooth back-to-top button
-      if (backToTopBtn) {
-        backToTopBtn.addEventListener('click', () => {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      }
-    })();
-  </script>
-</body>
+        const cookieOkBtn = document.getElementById("cookieOkBtn");
+        const cookieCloseBtn = document.getElementById("cookieCloseBtn");
+        if (cookieOkBtn)
+          cookieOkBtn.addEventListener("click", dismissCookieBar);
+        if (cookieCloseBtn)
+          cookieCloseBtn.addEventListener("click", dismissCookieBar);
+
+        // Smooth back-to-top button
+        if (backToTopBtn) {
+          backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

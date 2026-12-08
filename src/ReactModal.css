@@ -1,0 +1,395 @@
+.react-modal-trigger,
+.react-modal-action {
+  border: 0;
+  border-radius: 4px;
+  background: #c91a76;
+  color: #fff;
+  cursor: pointer;
+  font:
+    600 13px "Montserrat",
+    "Open Sans",
+    sans-serif;
+  padding: 10px 18px;
+  transition: background-color 0.2s ease;
+}
+
+.react-modal-trigger {
+  margin-left: 12px;
+}
+
+.react-modal-trigger:hover,
+.react-modal-action:hover {
+  background: #002d6e;
+}
+
+.react-modal-action:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.react-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(15, 23, 42, 0.68);
+  backdrop-filter: blur(2px);
+}
+
+.react-modal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(94vw, 1280px);
+  height: min(88vh, 900px);
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #c91a76;
+  border-radius: 10px;
+  background: #fff;
+  padding: 30px 32px;
+  color: #555e68;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  font-family: "Open Sans", sans-serif;
+}
+
+.react-modal h2 {
+  margin: 20px 36px 12px 0;
+  color: #1b365d;
+  font:
+    600 20px "Montserrat",
+    sans-serif;
+}
+
+.react-modal p {
+  line-height: 1.65;
+}
+
+.react-search-intro {
+  margin: 0 0 20px;
+}
+
+.react-search-form {
+  display: grid;
+  gap: 8px;
+}
+
+.react-search-label {
+  color: #1b365d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.react-search-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.react-search-controls input[type="search"] {
+  min-width: 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 10px 12px;
+  color: #1f2937;
+  font:
+    14px "Open Sans",
+    sans-serif;
+}
+
+.react-search-controls input[type="search"]:focus-visible {
+  outline: 3px solid rgba(27, 54, 93, 0.25);
+  border-color: #1b365d;
+}
+
+.react-search-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.react-prompt-logging {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #1b365d;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.react-prompt-logging input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #c91a76;
+}
+
+.react-prompt-logging input:focus-visible {
+  outline: 3px solid rgba(27, 54, 93, 0.3);
+  outline-offset: 3px;
+}
+
+.react-prompt-logging input:disabled {
+  cursor: wait;
+}
+
+.react-ai-disclosure {
+  align-self: flex-start;
+  margin-top: 12px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #1b365d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  text-decoration: underline;
+  text-decoration-color: #c91a76;
+  text-underline-offset: 3px;
+}
+
+.react-ai-disclosure:hover {
+  color: #c91a76;
+}
+
+.react-ai-disclosure:focus-visible {
+  border-radius: 2px;
+  outline: 3px solid rgba(27, 54, 93, 0.3);
+  outline-offset: 3px;
+}
+
+.react-search-feedback:empty {
+  display: none;
+}
+
+.react-search-feedback {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  margin-top: 20px;
+}
+
+.react-search-status,
+.react-search-error,
+.react-search-notice,
+.react-search-summary {
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+.react-search-error {
+  color: #b91c1c;
+}
+
+.react-search-notice {
+  color: #6b7280;
+}
+
+.react-search-summary {
+  color: #1b365d;
+  font-weight: 600;
+}
+
+.react-search-results {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.react-search-results li {
+  margin: 8px 0;
+  padding-left: 4px;
+  line-height: 1.5;
+}
+
+.react-search-results a {
+  color: #1b365d;
+  font-weight: 600;
+  text-decoration-color: #c91a76;
+  text-underline-offset: 3px;
+}
+
+.react-search-results a:hover {
+  color: #c91a76;
+}
+
+.react-faq {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.react-modal .react-faq-title {
+  margin: 0 36px 16px 0;
+  color: #1b365d;
+  font:
+    600 19px "Montserrat",
+    sans-serif;
+}
+
+.react-faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.react-faq-item {
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fff;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.react-faq-item[open] {
+  border-color: #c91a76;
+  box-shadow: 0 4px 14px rgba(27, 54, 93, 0.08);
+}
+
+.react-faq-question {
+  position: relative;
+  display: block;
+  padding: 16px 54px 16px 18px;
+  color: #1b365d;
+  cursor: pointer;
+  font:
+    600 14px/1.5 "Montserrat",
+    sans-serif;
+  list-style: none;
+  transition:
+    color 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.react-faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.react-faq-question::after {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  display: flex;
+  width: 26px;
+  height: 26px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fdf2f8;
+  color: #c91a76;
+  content: "+";
+  font:
+    400 20px/1 "Open Sans",
+    sans-serif;
+  transform: translateY(-50%);
+}
+
+.react-faq-item[open] .react-faq-question::after {
+  background: #002d6e;
+  color: #fff;
+  content: "\2212";
+}
+
+.react-faq-question:hover {
+  background: #f8fafc;
+  color: #c91a76;
+}
+
+.react-faq-question:focus-visible {
+  border-radius: 7px;
+  outline: 3px solid rgba(27, 54, 93, 0.3);
+  outline-offset: -3px;
+}
+
+.react-faq-answer {
+  border-top: 1px solid #eef2f6;
+  padding: 16px 18px;
+  color: #555e68;
+  font-size: 13px;
+}
+
+.react-faq-answer p {
+  margin: 0 0 12px;
+  line-height: 1.7;
+}
+
+.react-faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+.react-faq-answer ol {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 22px;
+}
+
+.react-faq-answer a {
+  color: #1b365d;
+  font-weight: 600;
+  text-decoration-color: #c91a76;
+  text-underline-offset: 3px;
+}
+
+.react-faq-answer a:hover {
+  color: #c91a76;
+}
+
+.react-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.react-modal-back {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  border: 0;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.react-modal-close:focus-visible,
+.react-modal-trigger:focus-visible,
+.react-modal-action:focus-visible {
+  outline: 3px solid #1b365d;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .react-modal {
+    width: calc(100vw - 32px);
+    height: calc(100vh - 48px);
+    max-height: calc(100dvh - 32px);
+    padding: 22px 18px;
+  }
+
+  .react-faq-question {
+    padding: 14px 48px 14px 14px;
+    font-size: 13px;
+  }
+
+  .react-faq-answer {
+    padding: 14px;
+  }
+
+  .react-search-controls {
+    grid-template-columns: 1fr;
+  }
+}
